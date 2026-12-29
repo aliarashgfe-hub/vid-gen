@@ -1,0 +1,132 @@
+[
+  {
+    "id": "ad-1798565705454-0d6767",
+    "projectId": "dar-dijlah-coffee",
+    "projectTitle": "دار دجلة · أول ضوء في بغداد",
+    "status": "completed",
+    "progress": 100,
+    "currentStep": "Render & QA complete",
+    "format": "9:16",
+    "fps": 30,
+    "quality": "standard",
+    "createdAt": "2026-12-29T17:35:05.454Z",
+    "updatedAt": "2026-12-29T17:36:47.781Z",
+    "durationSec": 12.31,
+    "logs": [
+      "[17:35:05] Starting 9:16 (1080x1920 @ 30fps, standard)",
+      "[17:35:05] Generated HyperFrames composition: /compositions/dar-dijlah-coffee/index.html (3 scenes)",
+      "[17:35:05] Scene 1 image: ad_scene_coffee_beans_1798565336363.jpg (zoom_in)",
+      "[17:35:22] Scene 2 image: ad_scene_espresso_pour_1798565336075.jpg (pan_left)",
+      "[17:35:37] Scene 3 image: ad_scene_baghdad_morning_1798565336583.jpg (zoom_out)",
+      "[17:36:19] Joined 3 scenes with xfade transitions",
+      "[17:36:20] Generated procedural warm ambient bed (48kHz stereo)",
+      "[17:36:43] Subtitle shaper verified: FriBidi 1.0.8 (SIMPLE) HarfBuzz-ng 6.0.0 (COMPLEX)",
+      "[17:36:43] Arabic fonts resolved: Noto Kufi Arabic, 700, 0 -> NotoKufiArabic-Bold.ttf | Noto Kufi Arabic, 700, 0 -> NotoSans-Bold.ttf | Noto Sans Arabic, 700, 0 -> NotoSansArabic-Bold.ttf",
+      "[17:36:47] Completed output.mp4 (4228 KB, 12.31s)"
+    ],
+    "engine": "ffmpeg_harfbuzz_libass",
+    "hyperframesIndexUrl": "/compositions/dar-dijlah-coffee/index.html",
+    "assSubtitleUrl": "/renders/ad-1798565705454-0d6767/captions.ass",
+    "outputUrl": "/renders/ad-1798565705454-0d6767/output.mp4",
+    "qa": {
+      "checkedAt": "2026-12-29T17:36:47.781Z",
+      "overallStatus": "pass",
+      "metrics": {
+        "width": 1080,
+        "height": 1920,
+        "aspectRatio": "9:16",
+        "fps": 30,
+        "durationSec": 12.31,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "audioSampleRate": 48000,
+        "audioChannels": 2,
+        "fileSizeBytes": 4329859,
+        "bitrateKbps": 2814
+      },
+      "checks": [
+        {
+          "id": "video-res",
+          "category": "video",
+          "label": "Resolution & Aspect Ratio",
+          "status": "pass",
+          "detail": "1080×1920 (9:16) · expected 1080×1920"
+        },
+        {
+          "id": "video-codec",
+          "category": "video",
+          "label": "Codec & Frame Rate",
+          "status": "pass",
+          "detail": "H264 · 30 fps · 2814 kbps"
+        },
+        {
+          "id": "arabic-shaping",
+          "category": "arabic",
+          "label": "HarfBuzz Arabic Shaping & BiDi",
+          "status": "pass",
+          "detail": "Verified via FriBidi 1.0.8 (SIMPLE) HarfBuzz-ng 6.0.0 (COMPLEX) with RLE/PDF/LRI/PDI isolation."
+        },
+        {
+          "id": "subtitle-sync",
+          "category": "subtitles",
+          "label": "Subtitle Synchronization",
+          "status": "pass",
+          "detail": "Word-timed RTL ASS captions burned within 9:16 title-safe margins."
+        },
+        {
+          "id": "audio-stream",
+          "category": "audio",
+          "label": "Audio Track & Loudness",
+          "status": "pass",
+          "detail": "AAC · 48000 Hz · 2ch · normalized -16 LUFS"
+        },
+        {
+          "id": "continuity",
+          "category": "continuity",
+          "label": "Scene Continuity & Transitions",
+          "status": "pass",
+          "detail": "Extracted 4 verification frames across 3 scenes."
+        }
+      ],
+      "contactSheetUrl": "/renders/ad-1798565705454-0d6767/frames/contact-sheet.jpg",
+      "frameUrls": [
+        {
+          "label": "Scene 01 · حبات التحميص",
+          "timeSec": 1.4,
+          "url": "/renders/ad-1798565705454-0d6767/frames/frame-01.jpg"
+        },
+        {
+          "label": "Scene 02 · لحظة الاستخلاص",
+          "timeSec": 5.1,
+          "url": "/renders/ad-1798565705454-0d6767/frames/frame-02.jpg"
+        },
+        {
+          "label": "Scene 03 · صباح بغداد",
+          "timeSec": 9,
+          "url": "/renders/ad-1798565705454-0d6767/frames/frame-03.jpg"
+        },
+        {
+          "label": "End Card CTA",
+          "timeSec": 11.71,
+          "url": "/renders/ad-1798565705454-0d6767/frames/frame-04.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ad-1798568384575-04ff40",
+    "projectId": "dar-dijlah-coffee",
+    "projectTitle": "دار دجلة · صباح بغداد بنكهة التحميص الأول",
+    "status": "queued",
+    "progress": 2,
+    "currentStep": "Queued for rendering",
+    "format": "9:16",
+    "fps": 30,
+    "quality": "standard",
+    "createdAt": "2026-12-29T18:19:44.575Z",
+    "updatedAt": "2026-12-29T18:19:44.575Z",
+    "durationSec": 12,
+    "logs": [],
+    "engine": "ffmpeg_harfbuzz_libass"
+  }
+]

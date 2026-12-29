@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1200
+PlayResY: 320
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Label,JetBrains Mono,20,&H006AB8E6,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,48,48,36,1
+Style: TestAr,Noto Kufi Arabic,46,&H00EAF1F4,&H006AB8E6,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,2,0,5,60,60,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.00,Label,,0,0,0,,ARABIC LIGATURE & LAM-ALEF STRESS
+Dialogue: 1,0:00:00.00,0:00:01.00,TestAr,,0,0,0,,‫الأصالة، الإبداع، والاستثنائية — لأول مرة في بغداد والعالم.‬‏

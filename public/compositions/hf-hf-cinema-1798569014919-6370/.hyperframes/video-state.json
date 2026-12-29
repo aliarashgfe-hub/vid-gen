@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "historyId": "122ddb59-128f-48d3-87ae-c681474077a3",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/fonts/DejaVuSansMono.ttf": {
+      "hash": "0f5db4f1749979d961019838b160bec74abdf7f9eca69553fe1aa856bbff49a4",
+      "content": "/home/appuser/.cache/hyperframes/history/122ddb59-128f-48d3-87ae-c681474077a3/blobs/0f/0f5db4f1749979d961019838b160bec74abdf7f9eca69553fe1aa856bbff49a4"
+    },
+    "assets/fonts/NotoKufiArabic-Bold.ttf": {
+      "hash": "11c1608fb7c70135ab4cfd126f2300c81c7ca08c9bcffaff61b947edba234e65",
+      "content": "/home/appuser/.cache/hyperframes/history/122ddb59-128f-48d3-87ae-c681474077a3/blobs/11/11c1608fb7c70135ab4cfd126f2300c81c7ca08c9bcffaff61b947edba234e65"
+    },
+    "assets/fonts/NotoKufiArabic-Regular.ttf": {
+      "hash": "befb9d07506942ba2a7e0e85c65a24a76792c937d812bc80f1095d0f660cf330",
+      "content": "/home/appuser/.cache/hyperframes/history/122ddb59-128f-48d3-87ae-c681474077a3/blobs/be/befb9d07506942ba2a7e0e85c65a24a76792c937d812bc80f1095d0f660cf330"
+    },
+    "assets/fonts/NotoSansArabic-Bold.ttf": {
+      "hash": "ded6fc7359ca36d15d7aab9ef0c066e21ce48b26a069994d6602fa2cb9a1b952",
+      "content": "/home/appuser/.cache/hyperframes/history/122ddb59-128f-48d3-87ae-c681474077a3/blobs/de/ded6fc7359ca36d15d7aab9ef0c066e21ce48b26a069994d6602fa2cb9a1b952"
+    },
+    "assets/fonts/NotoSansArabic-Regular.ttf": {
+      "hash": "504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e",
+      "content": "/home/appuser/.cache/hyperframes/history/122ddb59-128f-48d3-87ae-c681474077a3/blobs/50/504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e"
+    },
+    "assets/vendor/gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "/home/appuser/.cache/hyperframes/history/122ddb59-128f-48d3-87ae-c681474077a3/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "assets/vendor/three.iife.min.js": {
+      "hash": "d6ec2219f0a96d16403af0a21c6fda513ef3473c6deb970cd298538c618ae1f3",
+      "content": "/home/appuser/.cache/hyperframes/history/122ddb59-128f-48d3-87ae-c681474077a3/blobs/d6/d6ec2219f0a96d16403af0a21c6fda513ef3473c6deb970cd298538c618ae1f3"
+    },
+    "index.html": {
+      "hash": "af25534147b6c5cdf5eb0f71301ce614679f7abb356315a975df8d4199ed15a0",
+      "content": "/home/appuser/.cache/hyperframes/history/122ddb59-128f-48d3-87ae-c681474077a3/blobs/af/af25534147b6c5cdf5eb0f71301ce614679f7abb356315a975df8d4199ed15a0"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "86dcb802-1b65-4a3f-a29e-be2328b59d4d"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "86dcb802-1b65-4a3f-a29e-be2328b59d4d",
+        "scope": "project",
+        "report": "/app/applet/public/compositions/hf-hf-cinema-1798569014919-6370/.hyperframes/artifacts/checks/86dcb802-1b65-4a3f-a29e-be2328b59d4d.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "faces": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798569057725,
+        "contentHash": "4ab4d9b0573cd558866c59a9bd7aa5cfd45339759a8ae31d221bb7f746c561d1",
+        "revision": null,
+        "inputFingerprint": "e641e40d408b7f0db07f056e103e0ed53b2a23a62cfa4dc54124edcdc611fb9c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "2ee6dbb7-2a05-4bc7-8d84-1b88c6a8aa4d",
+      "completedAt": 1798569184511,
+      "output": "/app/applet/public/renders/hf-cinema-1798569014919-6370/raw-video.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

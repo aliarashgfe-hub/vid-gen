@@ -1,0 +1,36 @@
+[Script Info]
+Title: Qalam Studio Arabic Ad Composition
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: BrandHeader,Noto Kufi Arabic,39,&H006AB8E6,&H00EAF1F4,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,2,0,8,72,72,115,1
+Style: Headline,Noto Kufi Arabic,78,&H00EAF1F4,&H006AB8E6,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,3,1,5,72,72,720,1
+Style: Subline,Noto Sans Arabic,48,&H00EAF1F4,&H006AB8E6,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,2,0,5,80,80,620,1
+Style: Caption,Noto Sans Arabic,46,&H00EAF1F4,&H006AB8E6,&HB80B0D10,&HB80B0D10,-1,0,0,0,100,100,0,0,3,14,0,2,72,72,420,1
+Style: CTACard,Noto Kufi Arabic,52,&H006AB8E6,&H00EAF1F4,&HAA0B0D10,&HAA0B0D10,-1,0,0,0,100,100,0,0,3,14,0,2,72,72,555,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.20,0:00:11.85,BrandHeader,,0,0,0,,{\fad(350,300)}‫دار دجلة  ·  ⁦Dar Dijlah⁩‬‏
+Dialogue: 3,0:00:00.25,0:00:03.60,Headline,,0,0,0,,{\an5\pos(540,845)\fad(320,240)\blur1.5\t(0,260,\blur0)}‫مو كل قهوة… تبدي يومك صح‬‏
+Dialogue: 3,0:00:00.53,0:00:03.60,Subline,,0,0,0,,{\an5\pos(540,1018)\fad(280,220)}‫إصدار الصباح البغدادي · محمصة مختصة‬‏
+Dialogue: 4,0:00:00.20,0:00:01.42,Caption,,0,0,0,,{\fad(180,90)}‫مو كل قهوة تصحّيك،‬‏
+Dialogue: 4,0:00:01.42,0:00:02.33,Caption,,0,0,0,,{\fad(90,90)}‫بس أول رشفة من‬‏
+Dialogue: 4,0:00:02.33,0:00:03.58,Caption,,0,0,0,,{\fad(90,90)}‫دار دجلة تغيّر مزاج‬‏
+Dialogue: 4,0:00:03.58,0:00:03.95,Caption,,0,0,0,,{\fad(90,180)}‫اليوم.‬‏
+Dialogue: 3,0:00:03.95,0:00:07.50,Headline,,0,0,0,,{\an5\pos(540,845)\fad(320,240)\blur1.5\t(0,260,\blur0)}‫تحميص هادئ. نكهة أصيلة.‬‏
+Dialogue: 3,0:00:04.23,0:00:07.50,Subline,,0,0,0,,{\an5\pos(540,1018)\fad(280,220)}‫توازن دقيق · ⁦100% Arabica⁩‬‏
+Dialogue: 4,0:00:03.90,0:00:04.99,Caption,,0,0,0,,{\fad(180,90)}‫نحمّص كل حبة على‬‏
+Dialogue: 4,0:00:04.99,0:00:06.38,Caption,,0,0,0,,{\fad(90,90)}‫نار هادية، حتى توصلك‬‏
+Dialogue: 4,0:00:06.38,0:00:07.85,Caption,,0,0,0,,{\fad(90,180)}‫بنفس الدفء والأصالة.‬‏
+Dialogue: 3,0:00:07.85,0:00:11.85,Headline,,0,0,0,,{\an5\pos(540,845)\fad(320,240)\blur1.5\t(0,260,\blur0)}‫دار دجلة للقهوة المختصة‬‏
+Dialogue: 3,0:00:08.13,0:00:11.85,Subline,,0,0,0,,{\an5\pos(540,1018)\fad(280,220)}‫قهوة على مزاج صباحك.‬‏
+Dialogue: 4,0:00:07.80,0:00:10.20,Caption,,0,0,0,,{\fad(180,90)}‫دار دجلة… قهوة على‬‏
+Dialogue: 4,0:00:10.20,0:00:11.80,Caption,,0,0,0,,{\fad(90,180)}‫مزاج صباحك.‬‏
+Dialogue: 4,0:00:08.20,0:00:11.90,CTACard,,0,0,0,,{\fad(260,150)}‫اطلب إصدار الصباح الآن · ⁦Dar Dijlah⁩‬‏

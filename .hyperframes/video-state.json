@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "historyId": "2714e262-cf4c-4a32-9572-5124ede60a28",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "bun.lock": {
+      "hash": "02550fea56ce8ac169b07f5bf223d8f619814824aefdccda6c4cc0d94c6a2458",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/02/02550fea56ce8ac169b07f5bf223d8f619814824aefdccda6c4cc0d94c6a2458"
+    },
+    "data/projects/dar-dijlah-coffee.json": {
+      "hash": "5d7d97163a6b5c4c036e6c3f9573b5405499a07ec72ede85bb1b3d3d689db035",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/5d/5d7d97163a6b5c4c036e6c3f9573b5405499a07ec72ede85bb1b3d3d689db035"
+    },
+    "index.html": {
+      "hash": "c1b418520081c409fe254086248962d8a2fcd7588a3742ac8fb25b8f48a31930",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/c1/c1b418520081c409fe254086248962d8a2fcd7588a3742ac8fb25b8f48a31930"
+    },
+    "metadata.json": {
+      "hash": "ce09dd2a72a6f1447fa3e153709decc2e8c7e67f832a5b4ea25c9d48a1fcaccc",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/ce/ce09dd2a72a6f1447fa3e153709decc2e8c7e67f832a5b4ea25c9d48a1fcaccc"
+    },
+    "package.json": {
+      "hash": "11758dc07121aee94167e1f9960f5ff5b172d50bd944f78e5fd366f47ea943a0",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/11/11758dc07121aee94167e1f9960f5ff5b172d50bd944f78e5fd366f47ea943a0"
+    },
+    "public/audio/vo-dar-dijlah-coffee-1798567978912.wav": {
+      "hash": "9177ec5636237754be8cc2ab8ba410f1c137a048535b6a148ea2da771ac6f3a1",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/91/9177ec5636237754be8cc2ab8ba410f1c137a048535b6a148ea2da771ac6f3a1"
+    },
+    "public/compositions/cinematic-demo-test/assets/fonts/DejaVuSansMono.ttf": {
+      "hash": "0f5db4f1749979d961019838b160bec74abdf7f9eca69553fe1aa856bbff49a4",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/0f/0f5db4f1749979d961019838b160bec74abdf7f9eca69553fe1aa856bbff49a4"
+    },
+    "public/compositions/cinematic-demo-test/assets/fonts/NotoKufiArabic-Bold.ttf": {
+      "hash": "11c1608fb7c70135ab4cfd126f2300c81c7ca08c9bcffaff61b947edba234e65",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/11/11c1608fb7c70135ab4cfd126f2300c81c7ca08c9bcffaff61b947edba234e65"
+    },
+    "public/compositions/cinematic-demo-test/assets/fonts/NotoKufiArabic-Regular.ttf": {
+      "hash": "befb9d07506942ba2a7e0e85c65a24a76792c937d812bc80f1095d0f660cf330",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/be/befb9d07506942ba2a7e0e85c65a24a76792c937d812bc80f1095d0f660cf330"
+    },
+    "public/compositions/cinematic-demo-test/assets/fonts/NotoSansArabic-Bold.ttf": {
+      "hash": "ded6fc7359ca36d15d7aab9ef0c066e21ce48b26a069994d6602fa2cb9a1b952",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/de/ded6fc7359ca36d15d7aab9ef0c066e21ce48b26a069994d6602fa2cb9a1b952"
+    },
+    "public/compositions/cinematic-demo-test/assets/fonts/NotoSansArabic-Regular.ttf": {
+      "hash": "504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/50/504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e"
+    },
+    "public/compositions/cinematic-demo-test/assets/vendor/gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "public/compositions/cinematic-demo-test/assets/vendor/three.iife.min.js": {
+      "hash": "d6ec2219f0a96d16403af0a21c6fda513ef3473c6deb970cd298538c618ae1f3",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/d6/d6ec2219f0a96d16403af0a21c6fda513ef3473c6deb970cd298538c618ae1f3"
+    },
+    "public/compositions/cinematic-demo-test/index.html": {
+      "hash": "994456c2b598cd60d2a62d9022c9f449144c885cc566a2748948ce3130a952e7",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/99/994456c2b598cd60d2a62d9022c9f449144c885cc566a2748948ce3130a952e7"
+    },
+    "public/compositions/dar-dijlah-coffee/SPEC.md": {
+      "hash": "b88f84593882aba16a32b882320032caab38b1a171ff975b4273801f3deb5578",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/b8/b88f84593882aba16a32b882320032caab38b1a171ff975b4273801f3deb5578"
+    },
+    "public/compositions/dar-dijlah-coffee/assets/scene-01.jpg": {
+      "hash": "e71f3e749f614cd6b0b9a102093dc8035fb248a82403d8bf72247e8bf3786f53",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/e7/e71f3e749f614cd6b0b9a102093dc8035fb248a82403d8bf72247e8bf3786f53"
+    },
+    "public/compositions/dar-dijlah-coffee/assets/scene-02.jpg": {
+      "hash": "ed38a179fa76d7906bff9321047370e41a95493c1c7bf9ac4720481cac868be9",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/ed/ed38a179fa76d7906bff9321047370e41a95493c1c7bf9ac4720481cac868be9"
+    },
+    "public/compositions/dar-dijlah-coffee/assets/scene-03.jpg": {
+      "hash": "eebcc3f5cd65b9b44b7b3cb20502ef5f2076b8086333b096c6bd8ca3deca790f",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/ee/eebcc3f5cd65b9b44b7b3cb20502ef5f2076b8086333b096c6bd8ca3deca790f"
+    },
+    "public/compositions/dar-dijlah-coffee/compositions/scene-01.html": {
+      "hash": "3ccfe9ca3798e879c9022a34064f44fad76340767182a416b120a61c7e403807",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/3c/3ccfe9ca3798e879c9022a34064f44fad76340767182a416b120a61c7e403807"
+    },
+    "public/compositions/dar-dijlah-coffee/compositions/scene-02.html": {
+      "hash": "d3e2b8f1d6635013444fc458254a06867fcf3a2ae26c5974479733de3becbf2e",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/d3/d3e2b8f1d6635013444fc458254a06867fcf3a2ae26c5974479733de3becbf2e"
+    },
+    "public/compositions/dar-dijlah-coffee/compositions/scene-03.html": {
+      "hash": "0a22d6510dc4849a88ddad07bd1353d3ac8ab88baf18d9f149b553bfa8202148",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/0a/0a22d6510dc4849a88ddad07bd1353d3ac8ab88baf18d9f149b553bfa8202148"
+    },
+    "public/compositions/dar-dijlah-coffee/index.html": {
+      "hash": "b0c602a8f58cb690db5e3a0011d25f611d035d5e9c711dc36be25a74bd7e460f",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/b0/b0c602a8f58cb690db5e3a0011d25f611d035d5e9c711dc36be25a74bd7e460f"
+    },
+    "public/vendor/fonts/DejaVuSansMono.ttf": {
+      "hash": "0f5db4f1749979d961019838b160bec74abdf7f9eca69553fe1aa856bbff49a4",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/0f/0f5db4f1749979d961019838b160bec74abdf7f9eca69553fe1aa856bbff49a4"
+    },
+    "public/vendor/fonts/NotoKufiArabic-Bold.ttf": {
+      "hash": "11c1608fb7c70135ab4cfd126f2300c81c7ca08c9bcffaff61b947edba234e65",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/11/11c1608fb7c70135ab4cfd126f2300c81c7ca08c9bcffaff61b947edba234e65"
+    },
+    "public/vendor/fonts/NotoKufiArabic-Regular.ttf": {
+      "hash": "befb9d07506942ba2a7e0e85c65a24a76792c937d812bc80f1095d0f660cf330",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/be/befb9d07506942ba2a7e0e85c65a24a76792c937d812bc80f1095d0f660cf330"
+    },
+    "public/vendor/fonts/NotoSansArabic-Bold.ttf": {
+      "hash": "ded6fc7359ca36d15d7aab9ef0c066e21ce48b26a069994d6602fa2cb9a1b952",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/de/ded6fc7359ca36d15d7aab9ef0c066e21ce48b26a069994d6602fa2cb9a1b952"
+    },
+    "public/vendor/fonts/NotoSansArabic-Regular.ttf": {
+      "hash": "504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/50/504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e"
+    },
+    "public/vendor/gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "public/vendor/three.iife.min.js": {
+      "hash": "d6ec2219f0a96d16403af0a21c6fda513ef3473c6deb970cd298538c618ae1f3",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/d6/d6ec2219f0a96d16403af0a21c6fda513ef3473c6deb970cd298538c618ae1f3"
+    },
+    "server/aiDirectors.ts": {
+      "hash": "89cdaa5fef520dda3e7b5f600fd20a62199c428c39a7aa3a80719e52388b0882",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/89/89cdaa5fef520dda3e7b5f600fd20a62199c428c39a7aa3a80719e52388b0882"
+    },
+    "server/arabicEngine.ts": {
+      "hash": "d4959e2843e5fd08505c06fc7df87568fdf289ce0475b06a121cb90fc8a03810",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/d4/d4959e2843e5fd08505c06fc7df87568fdf289ce0475b06a121cb90fc8a03810"
+    },
+    "server/config.ts": {
+      "hash": "e615a0a4a70c345cc1877a8a68d55ddb95c441f425cbfc823a289d22a1c79b10",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/e6/e615a0a4a70c345cc1877a8a68d55ddb95c441f425cbfc823a289d22a1c79b10"
+    },
+    "server/hyperframesBuilder.ts": {
+      "hash": "0e468ec7604e1117a4f6b9562cdfdbaa564bc6a58cb7304f3c0691e312ac29db",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/0e/0e468ec7604e1117a4f6b9562cdfdbaa564bc6a58cb7304f3c0691e312ac29db"
+    },
+    "server/motionEngine/cinematicDemoBuilder.ts": {
+      "hash": "4c8ce3db5b572913bc706f47209f3e5355cdc793e83e21bd2d247a84ba7f2d6c",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/4c/4c8ce3db5b572913bc706f47209f3e5355cdc793e83e21bd2d247a84ba7f2d6c"
+    },
+    "server/motionEngine/hyperframesRenderer.ts": {
+      "hash": "415305a9637f9793435e2a6c976d3d38cb005bee8a45efbe101ebea3c272ce58",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/41/415305a9637f9793435e2a6c976d3d38cb005bee8a45efbe101ebea3c272ce58"
+    },
+    "server/motionEngine/motionRuntime.ts": {
+      "hash": "280eec412a7b20a5db9144e666d4518d03455c9d86de201617b0cb5505e34636",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/28/280eec412a7b20a5db9144e666d4518d03455c9d86de201617b0cb5505e34636"
+    },
+    "server/motionEngine/threeProductScene.ts": {
+      "hash": "801770b194530b002db8547db6e8942a31b6acd8a5910476965a13f364fdab14",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/80/801770b194530b002db8547db6e8942a31b6acd8a5910476965a13f364fdab14"
+    },
+    "server/renderEngine.ts": {
+      "hash": "0d44fb758ac754b386ccb698fa34a435128a40aabb8a628f54328213a9a1f616",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/0d/0d44fb758ac754b386ccb698fa34a435128a40aabb8a628f54328213a9a1f616"
+    },
+    "server/sampleProject.ts": {
+      "hash": "8fbd7e51c08985fcb90abb67669202e2e03a46516290326a0d09f86d1f5eba48",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/8f/8fbd7e51c08985fcb90abb67669202e2e03a46516290326a0d09f86d1f5eba48"
+    },
+    "server/skillsRegistry.ts": {
+      "hash": "44f65680972c17f65e2f7305b8772647a92dac097af939fc1680810ca71bc7c6",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/44/44f65680972c17f65e2f7305b8772647a92dac097af939fc1680810ca71bc7c6"
+    },
+    "server.ts": {
+      "hash": "0f70ceed4956baaa02f3f706e41bd4932121a58e7e209a295792cd959257401c",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/0f/0f70ceed4956baaa02f3f706e41bd4932121a58e7e209a295792cd959257401c"
+    },
+    "src/App.tsx": {
+      "hash": "99dc10e9afe1ac53975756e35937de4b371ff1d6b6a9cdc68609e5002ae39b28",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/99/99dc10e9afe1ac53975756e35937de4b371ff1d6b6a9cdc68609e5002ae39b28"
+    },
+    "src/assets/images/ad_hero_packaging_1798565337841.jpg": {
+      "hash": "a66a2dd18a5b7b90fd3b5f580b516fc697887221177ae2976cd5e5a5ca33a7a1",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/a6/a66a2dd18a5b7b90fd3b5f580b516fc697887221177ae2976cd5e5a5ca33a7a1"
+    },
+    "src/assets/images/ad_scene_baghdad_morning_1798565336583.jpg": {
+      "hash": "eebcc3f5cd65b9b44b7b3cb20502ef5f2076b8086333b096c6bd8ca3deca790f",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/ee/eebcc3f5cd65b9b44b7b3cb20502ef5f2076b8086333b096c6bd8ca3deca790f"
+    },
+    "src/assets/images/ad_scene_coffee_beans_1798565336363.jpg": {
+      "hash": "e71f3e749f614cd6b0b9a102093dc8035fb248a82403d8bf72247e8bf3786f53",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/e7/e71f3e749f614cd6b0b9a102093dc8035fb248a82403d8bf72247e8bf3786f53"
+    },
+    "src/assets/images/ad_scene_espresso_pour_1798565336075.jpg": {
+      "hash": "ed38a179fa76d7906bff9321047370e41a95493c1c7bf9ac4720481cac868be9",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/ed/ed38a179fa76d7906bff9321047370e41a95493c1c7bf9ac4720481cac868be9"
+    },
+    "src/components/ArabicLabView.tsx": {
+      "hash": "8539312a27c53e2ee62d970d92af15a4a53b34ec44a99f9c45aa2480456c0e55",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/85/8539312a27c53e2ee62d970d92af15a4a53b34ec44a99f9c45aa2480456c0e55"
+    },
+    "src/components/BriefAndPipelineView.tsx": {
+      "hash": "1ce126151f40b1e3c46277b225724a0c70efe5e260c3ef0997beec51189bff3c",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/1c/1ce126151f40b1e3c46277b225724a0c70efe5e260c3ef0997beec51189bff3c"
+    },
+    "src/components/HyperFramesSkillsView.tsx": {
+      "hash": "eeca2ed86ddea8db814428012c5cd3bec25ac2525adc6769dc26746835d17156",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/ee/eeca2ed86ddea8db814428012c5cd3bec25ac2525adc6769dc26746835d17156"
+    },
+    "src/components/RenderQaView.tsx": {
+      "hash": "584bc54fc79198934896c486f430e6107076d28143696a8998f8d24112714f20",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/58/584bc54fc79198934896c486f430e6107076d28143696a8998f8d24112714f20"
+    },
+    "src/components/StudioPreview.tsx": {
+      "hash": "3847fae44fd1ce52b163d76593d04f5b6653849b5f72c57ce6f2e93be3b95367",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/38/3847fae44fd1ce52b163d76593d04f5b6653849b5f72c57ce6f2e93be3b95367"
+    },
+    "src/index.css": {
+      "hash": "4e84d486c1a70f7662f971e1b3362dc00250760abafcf186a65ade01e00a0144",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/4e/4e84d486c1a70f7662f971e1b3362dc00250760abafcf186a65ade01e00a0144"
+    },
+    "src/main.tsx": {
+      "hash": "30d02ee59cb6576973dea4368093b2dcae692a40668f288fdbc66a114873fcd3",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/30/30d02ee59cb6576973dea4368093b2dcae692a40668f288fdbc66a114873fcd3"
+    },
+    "src/shared/types.ts": {
+      "hash": "85c303613418ba2fe9af73af6994402a08b77822b1ce69e360006af3a8c5fa57",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/85/85c303613418ba2fe9af73af6994402a08b77822b1ce69e360006af3a8c5fa57"
+    },
+    "tsconfig.json": {
+      "hash": "cbc914147cc208c35cb5f6d405f0f0bc3c1c76ae76bf45bbc4f588b924492d2a",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/cb/cbc914147cc208c35cb5f6d405f0f0bc3c1c76ae76bf45bbc4f588b924492d2a"
+    },
+    "vite.config.ts": {
+      "hash": "a010e1eafd6b967de7ce2067cb44402e65aa27648b515440bdd5050ba5c6c810",
+      "content": "/home/appuser/.cache/hyperframes/history/2714e262-cf4c-4a32-9572-5124ede60a28/blobs/a0/a010e1eafd6b967de7ce2067cb44402e65aa27648b515440bdd5050ba5c6c810"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "f02519bd-d479-4c4b-b4fd-4692ee72a15c"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "f02519bd-d479-4c4b-b4fd-4692ee72a15c",
+        "scope": "project",
+        "report": "/app/applet/.hyperframes/artifacts/checks/f02519bd-d479-4c4b-b4fd-4692ee72a15c.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": true,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "faces": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798568649025,
+        "contentHash": "909c7cdb88eec7cb52be528d18799979ae40e28632354927456aeac66e593c1f",
+        "revision": null,
+        "inputFingerprint": "6043cbe94c742229df2d7bccd546384b666ffec44acd67e4f6da41a6ab6708ec",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  }
+}

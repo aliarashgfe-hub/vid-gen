@@ -1,0 +1,124 @@
+[
+  {
+    "id": "hf-cinema-1798569014919-6370",
+    "projectId": "dar-dijlah-coffee",
+    "projectTitle": "دار دجلة · 3D Motion Graphics Demo",
+    "status": "completed",
+    "progress": 100,
+    "currentStep": "HyperFrames cinematic MP4 rendered & verified",
+    "format": "16:9",
+    "fps": 30,
+    "quality": "standard",
+    "createdAt": "2026-12-29T18:30:14.919Z",
+    "updatedAt": "2026-12-29T18:33:08.997Z",
+    "durationSec": 11,
+    "logs": [
+      "[18:30:14] Composition built: 1280×720 @ 30fps, 4 scenes, 112+ animated elements, Three.js 3D=true",
+      "[18:30:58] hyperframes check completed (ok=true)",
+      "[18:33:04] HyperFrames render finished (3928952 raw bytes)",
+      "[18:33:04] Renderer: [Browser:WARN] [.WebGL-0x1514020cfe00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat) |   1 HyperFrames skill out of date or missing. |   ",
+      "[18:33:06] Muxed 120 BPM cinematic audio track -> output.mp4",
+      "[18:33:08] DONE: output.mp4 (4022 KB, 11.01s)"
+    ],
+    "engine": "hyperframes_webgl",
+    "hyperframesIndexUrl": "/compositions/hf-hf-cinema-1798569014919-6370/index.html",
+    "outputUrl": "/renders/hf-cinema-1798569014919-6370/output.mp4",
+    "qa": {
+      "checkedAt": "2026-12-29T18:33:08.996Z",
+      "overallStatus": "pass",
+      "metrics": {
+        "width": 1280,
+        "height": 720,
+        "aspectRatio": "16:9",
+        "fps": 30,
+        "durationSec": 11.01,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "audioSampleRate": 48000,
+        "audioChannels": 2,
+        "fileSizeBytes": 4119026,
+        "bitrateKbps": 2993
+      },
+      "checks": [
+        {
+          "id": "hf-engine",
+          "category": "video",
+          "label": "HyperFrames Headless WebGL Engine",
+          "status": "pass",
+          "detail": "Rendered deterministically via hyperframes@0.10.81 + chrome-headless-shell (112+ coordinated elements)."
+        },
+        {
+          "id": "hf-3d",
+          "category": "continuity",
+          "label": "Genuine Three.js 3D Product Scene",
+          "status": "pass",
+          "detail": "Composite 10-part canister, lid disassembly, 3 gyroscope rings, 18 InstancedMesh beans, 650 rising particles."
+        },
+        {
+          "id": "hf-res",
+          "category": "video",
+          "label": "Resolution & Frame Rate",
+          "status": "pass",
+          "detail": "1280×720 (16:9) · 30 fps · 2993 kbps"
+        },
+        {
+          "id": "hf-arabic",
+          "category": "arabic",
+          "label": "Arabic RTL Kinetic Typography",
+          "status": "pass",
+          "detail": "Rendered with local Noto Kufi Arabic & Noto Sans Arabic via Chromium HarfBuzz shaping; mask-up & word-level hits only."
+        },
+        {
+          "id": "hf-audio",
+          "category": "audio",
+          "label": "120 BPM Beat-Synced Audio",
+          "status": "pass",
+          "detail": "AAC · 48000 Hz stereo · hits locked at 1.92s, 6.00s, 8.00s (-16 LUFS)"
+        }
+      ],
+      "contactSheetUrl": "/renders/hf-cinema-1798569014919-6370/frames/contact-sheet.jpg",
+      "frameUrls": [
+        {
+          "label": "01 · Hook Grid & Reticle",
+          "timeSec": 0.75,
+          "url": "/renders/hf-cinema-1798569014919-6370/frames/kf-01.jpg"
+        },
+        {
+          "label": "02 · Hook Title Lock",
+          "timeSec": 1.55,
+          "url": "/renders/hf-cinema-1798569014919-6370/frames/kf-02.jpg"
+        },
+        {
+          "label": "03 · 3D Canister Reveal",
+          "timeSec": 2.75,
+          "url": "/renders/hf-cinema-1798569014919-6370/frames/kf-03.jpg"
+        },
+        {
+          "label": "04 · 3D Lid Disassembly",
+          "timeSec": 3.95,
+          "url": "/renders/hf-cinema-1798569014919-6370/frames/kf-04.jpg"
+        },
+        {
+          "label": "05 · 3D Orbit & Steam",
+          "timeSec": 5.15,
+          "url": "/renders/hf-cinema-1798569014919-6370/frames/kf-05.jpg"
+        },
+        {
+          "label": "06 · Kinetic Beat: حِرفة",
+          "timeSec": 6.32,
+          "url": "/renders/hf-cinema-1798569014919-6370/frames/kf-06.jpg"
+        },
+        {
+          "label": "07 · Kinetic Beat: أصالة",
+          "timeSec": 7.45,
+          "url": "/renders/hf-cinema-1798569014919-6370/frames/kf-07.jpg"
+        },
+        {
+          "label": "08 · Monogram & CTA",
+          "timeSec": 9.85,
+          "url": "/renders/hf-cinema-1798569014919-6370/frames/kf-08.jpg"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "Qalam Studio",
+  "description": "Code-driven AI advertising video production studio with HyperFrames compositions, integrated motion-design skills, and HarfBuzz-verified Arabic RTL rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

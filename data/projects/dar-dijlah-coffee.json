@@ -1,0 +1,151 @@
+{
+  "id": "dar-dijlah-coffee",
+  "updatedAt": "2026-12-29T18:19:44.600Z",
+  "brief": {
+    "brandNameAr": "دار دجلة",
+    "brandNameEn": "Dar Dijlah",
+    "productName": "محمصة قهوة مختصة — إصدار الصباح البغدادي",
+    "targetAudience": "عشّاق القهوة المختصة والمبدعون في بغداد والعراق",
+    "objective": "إطلاق تشكيلة التحميص الجديد وبناء حضور بصري فاخر على إنستغرام وتيك توك",
+    "dialect": "iraqi",
+    "toneAdjectives": "دافئ، أصيل، هادئ، فاخر",
+    "format": "9:16",
+    "fps": 30,
+    "quality": "standard",
+    "totalDurationSec": 12,
+    "callToAction": "اطلب إصدار الصباح الآن · Dar Dijlah",
+    "accentColor": "#E6B86A",
+    "arabicTitleFont": "Noto Kufi Arabic",
+    "arabicBodyFont": "Noto Sans Arabic",
+    "enableVoiceover": true,
+    "enableMusicBed": true,
+    "enableWordCaptions": true
+  },
+  "concept": {
+    "conceptTitle": "صباح بغداد بنكهة التحميص الأول",
+    "creativeInsight": "في بغداد، الصباح مو بس بداية يوم، هو لحظة هدوء وروقان تسبق ضجيج المدينة؛ وعشاق القهوة المختصة يبحثون عن فنجان يعكس أصالتهم وذوقهم الرفيع.",
+    "bigIdea": "نحوّل إصدار الصباح البغدادي من دار دجلة إلى طقس صباحي فاخر يجمع بين دفء الذاكرة البغدادية ودقة التحميص المختص الحديث.",
+    "emotionalArc": "هدوء صباحي أصيل يتصاعد إلى إحساس بالدفء والانتماء، وينتهي برغبة فورية في اقتناء التجربة.",
+    "toneMatrixCell": "Warm Prestige / Elevated Baghdadi Editorial",
+    "motionPersonality": "Premium",
+    "colorGradeNotes": "درجات كهرمانية دافئة مع ظلال إسبرسو عميقة وإبرازات ذهبية ناعمة تحاكي ضوء الفجر على شط دجلة.",
+    "bannedCliches": [
+      "أفضل في العالم",
+      "انطلق في رحلة لا تنسى",
+      "جودة عالية وأسعار مناسبة",
+      "اكتشف السحر"
+    ]
+  },
+  "script": {
+    "dialectLabel": "العراقية البغدادية الراقية (لغة إعلانية فاخرة)",
+    "headline": "الصباح البغدادي.. على أصوله",
+    "fullVoiceover": "صباح بغداد يبدأ بهدوء، وريحة تحميص تملي المكان دفو. إصدار الصباح البغدادي من دار دجلة؛ حمصة مختصة، موزونة بذوق، وتليق بأول فنجان بيومك. اطلب إصدار الصباح الآن.",
+    "lines": [
+      {
+        "id": "line-1",
+        "beat": "hook",
+        "spokenText": "صباح بغداد يبدأ بهدوء، وريحة تحميص تملي المكان دفو.",
+        "onScreenText": "الصباح البغدادي.. على أصوله",
+        "durationSec": 4,
+        "deliveryNote": "صوت هادئ ودافئ بإيقاع بطيء متزن، كهمسة صباحية واثقة."
+      },
+      {
+        "id": "line-2",
+        "beat": "story",
+        "spokenText": "إصدار الصباح البغدادي من دار دجلة؛ حمصة مختصة، موزونة بذوق، وتليق بأول فنجان بيومك.",
+        "onScreenText": "تحميص مختص · دفء أصيل",
+        "durationSec": 4.5,
+        "deliveryNote": "نبرة فاخرة ومعتدلة التركيز مع وقفة قصيرة بعد كلمة دجلة."
+      },
+      {
+        "id": "line-3",
+        "beat": "cta",
+        "spokenText": "اطلب إصدار الصباح الآن.",
+        "onScreenText": "اطلب إصدار الصباح الآن · Dar Dijlah",
+        "durationSec": 4.5,
+        "deliveryNote": "حسم لطيف وواثق، مع هدوء يترك أثراً بصرياً وسمعياً في الخاتمة."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "order": 1,
+      "title": "ضوء الفجر وحبوب البن",
+      "durationSec": 4,
+      "visualDescription": "لقطة ماكرو سينمائية لحبوب البن المحمصة الطازجة تسقط ببطء على سطح حجري داكن، بينما يعبر شعاع شمس ذهبي دافئ يبرز ملمس الحبوب والزيوت العطرية، مع بخار خفيف يتصاعد في الخلفية.",
+      "cameraAngle": "زاوية علوية مائلة 45 درجة مع عمق ميدان ضحل",
+      "cameraMovement": "zoom_in",
+      "cameraMovementLabel": "تقريب بطيء وسلس نحو قلب الحبوب",
+      "lighting": "إضاءة جانبية ذهبية دافئة تحاكي شروق الشمس في بغداد مع ظلال ناعمة عميقة",
+      "composition": "تركيز مركزي منخفض مع مساحة سلبية داكنة في الأعلى لظهور العنوان العربي بوضوح",
+      "headlineAr": "الصباح البغدادي",
+      "sublineAr": "على أصوله",
+      "voiceoverAr": "صباح بغداد يبدأ بهدوء، وريحة تحميص تملي المكان دفو.",
+      "transitionOut": "dissolve",
+      "sfxCue": "صوت سقوط حبوب القهوة الخشبي الناعم مع همس صباحي خفيف",
+      "scrimOpacity": 0.45,
+      "imageUrl": "/src/assets/images/ad_scene_coffee_beans_1798565336363.jpg"
+    },
+    {
+      "id": "scene-2",
+      "order": 2,
+      "title": "طقس التقطير الأول",
+      "durationSec": 4.5,
+      "visualDescription": "صبّ القهوة المختصة بخيط كهرماني رفيع من إبريق نحاسي فاخر داخل فنجان خزفي داكن، تتصاعد منه خيوط بخار ناعمة تحت إضاءة دافئة تبرز قوام القهوة.",
+      "cameraAngle": "مستوى العين القريب مع تركيز على تدفق القهوة",
+      "cameraMovement": "pan_right",
+      "cameraMovementLabel": "حركة أفقية هادئة ترافق الفنجان والبخار",
+      "lighting": "إضاءة خلفية ناعمة تبرز شفافية البخار ولمعان الذهب الكهرماني",
+      "composition": "قاعدة الأثلاث؛ الفنجان في الثلث الأيسر السفلي والنص في الثلث الأيمن العلوي",
+      "headlineAr": "تحميص مختص",
+      "sublineAr": "موزون بذوق لصباحك",
+      "voiceoverAr": "إصدار الصباح البغدادي من دار دجلة؛ حمصة مختصة، موزونة بذوق، وتليق بأول فنجان بيومك.",
+      "transitionOut": "fade",
+      "sfxCue": "صوت صب القهوة الدافئ الهادئ مع نغمة عود فردية رقيقة",
+      "scrimOpacity": 0.4,
+      "imageUrl": "/src/assets/images/ad_scene_espresso_pour_1798565336075.jpg"
+    },
+    {
+      "id": "scene-3",
+      "order": 3,
+      "title": "الإصدار الفاخر والختام",
+      "durationSec": 4.5,
+      "visualDescription": "لقطة بطولية فاخرة لعبوة إصدار الصباح البغدادي من دار دجلة بجانب فنجان القهوة الجاهز على طاولة خشبية داكنة، مع لمسة ضوئية ذهبية هادئة تحيط بالعبوة.",
+      "cameraAngle": "لقطة مستقيمة قليلاً من الأسفل لمنح العبوة حضوراً فاخراً",
+      "cameraMovement": "zoom_out",
+      "cameraMovementLabel": "تراجع بطيء يكشف التكوين الكامل للعبوة والفنجان",
+      "lighting": "إضاءة استوديو دافئة مركزة على العبوة مع تلاشي ناعم نحو الأطراف",
+      "composition": "مركز متوازن للعبوة مع زر الدعوة لاتخاذ إجراء في الأسفل بخط واضح",
+      "headlineAr": "دار دجلة · Dar Dijlah",
+      "sublineAr": "اطلب إصدار الصباح الآن",
+      "voiceoverAr": "اطلب إصدار الصباح الآن.",
+      "transitionOut": "fadeblack",
+      "sfxCue": "استقرار نغمة موسيقية دافئة مع إغلاق صوتي ناعم",
+      "scrimOpacity": 0.68,
+      "imageUrl": "/src/assets/images/ad_scene_baghdad_morning_1798565336583.jpg"
+    }
+  ],
+  "visual": {
+    "primaryColor": "#1C1410",
+    "surfaceColor": "#2A1F1A",
+    "accentColor": "#E6B86A",
+    "inkColor": "#F8F3EC",
+    "contrastGrade": "تباين سينمائي متوسط إلى عالٍ يحافظ على تفاصيل الظلال العميقة دون سحقها.",
+    "warmthGrade": "دافئ (+18) مع انحياز طفيف نحو الكهرماني والذهبي الطبيعي.",
+    "hierarchyRule": "العناوين بخط Noto Kufi Arabic بوزن ثقيل وحجم بارز، والنصوص الفرعية بخط Noto Sans Arabic بوزن متوسط وتباعد مريح يضمن سهولة القراءة على شاشات 9:16.",
+    "titleFont": "Noto Kufi Arabic",
+    "bodyFont": "Noto Sans Arabic"
+  },
+  "motion": {
+    "personality": "Premium",
+    "easingIn": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "easingOut": "cubic-bezier(0.64, 0, 0.78, 0)",
+    "baseUnitSec": 0.6,
+    "transitionFamily": "Dissolve / Soft Fade (0.5s)",
+    "staggerWordMs": 110,
+    "holdRuleSec": 1.4,
+    "arabicAnimationRule": "يُمنع منعاً باتاً تحريك الحروف العربية بشكل منفصل للحفاظ على اتصال الحروف؛ تُحرّك النصوص العربية على مستوى الكلمة أو السطر الكامل فقط باستخدام تدرج شفافية وحركة إزاحة رأسية ناعمة مع ضبابية خفيفة تتلاشى عند الاستقرار."
+  },
+  "lastRenderJobId": "ad-1798568384575-04ff40"
+}

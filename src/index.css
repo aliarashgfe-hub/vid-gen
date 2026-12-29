@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --studio-bg: #0b0d10;
+    --studio-surface: #12151a;
+    --studio-elevated: #181c23;
+    --studio-border: rgba(255, 255, 255, 0.08);
+    --studio-border-strong: rgba(255, 255, 255, 0.14);
+    --studio-ink: #f4f1ea;
+    --studio-muted: #9ba1ab;
+    --studio-accent: #e6b86a;
+    --studio-accent-ink: #111214;
+  }
+
+  body {
+    font-family: 'DM Sans', 'Noto Sans Arabic', system-ui, sans-serif;
+    background-color: var(--studio-bg);
+    color: var(--studio-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Outfit', 'Noto Kufi Arabic', system-ui, sans-serif;
+  }
+
+  .font-arabic-display {
+    font-family: 'Noto Kufi Arabic', 'Cairo', system-ui, sans-serif;
+  }
+
+  .font-arabic-body {
+    font-family: 'Noto Sans Arabic', 'Cairo', system-ui, sans-serif;
+  }
+
+  .font-arabic-naskh {
+    font-family: 'Noto Naskh Arabic', serif;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle cinema scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
