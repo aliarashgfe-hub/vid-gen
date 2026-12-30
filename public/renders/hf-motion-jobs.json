@@ -1,5 +1,155 @@
 [
   {
+    "id": "rabiiyat-vox-v1",
+    "projectId": "rabiiyat-vox",
+    "projectTitle": "ربيعيات · كولاج Vox تحريري (12 لوحة ورقية)",
+    "status": "completed",
+    "progress": 100,
+    "currentStep": "Rendered via vox-director local engine (Remotion 4 + 12 paper-collage posters + Foley)",
+    "format": "9:16",
+    "fps": 30,
+    "quality": "master",
+    "createdAt": "2026-12-30T21:02:27.894Z",
+    "updatedAt": "2026-12-30T21:02:27.894Z",
+    "durationSec": 40,
+    "outputUrl": "/renders/rabiiyat-vox-v1/output.mp4",
+    "logs": [
+      "[20:56:45] Vox Rabiiyat audio master ready (40.0s, 112 BPM Oud/Daf/ticks + paper Foley + Gemini Charon VO)",
+      "[20:57:07] Remotion webpack bundle ready (remotion-webpack-bundle-m79yPj)",
+      "[20:57:33] Selected RabiiyatVoxFilm: 1080×1920 @ 30fps (1200 frames)",
+      "[20:58:02] Render progress: 9%",
+      "[20:58:31] Render progress: 19%",
+      "[20:59:03] Render progress: 30%",
+      "[20:59:31] Render progress: 40%",
+      "[21:00:04] Render progress: 50%",
+      "[21:00:34] Render progress: 60%",
+      "[21:01:06] Render progress: 70%",
+      "[21:01:38] Render progress: 80%",
+      "[21:02:08] Render progress: 90%",
+      "[21:02:20] Render progress: 100%",
+      "[21:02:21] renderMedia finished (37419 KB)",
+      "[21:02:27] Extracted 12 shot keyframes + 4×3 contact-sheet.jpg"
+    ],
+    "qa": {
+      "checkedAt": "2026-12-30T21:02:27.894Z",
+      "overallStatus": "pass",
+      "metrics": {
+        "width": 1080,
+        "height": 1920,
+        "aspectRatio": "9:16",
+        "fps": 30,
+        "durationSec": 40,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "audioSampleRate": 48000,
+        "audioChannels": 2,
+        "fileSizeBytes": 38316669,
+        "bitrateKbps": 7663
+      },
+      "checks": [
+        {
+          "id": "vox-skill-posters",
+          "category": "continuity",
+          "label": "12 Hand-Cut Mesopotamian Paper-Collage Posters",
+          "status": "pass",
+          "detail": "6 beats × 2 shots (WIDE + CLOSE detail cut-in) following vox-director prompt-guide.md & beat-layer.md."
+        },
+        {
+          "id": "vox-motion-engine",
+          "category": "video",
+          "label": "Vox Local Motion-Collage Engine (1.2× Overscan)",
+          "status": "pass",
+          "detail": "Anti-monotony flat-safe camera rhythm, back/out slap easings, impact shake, whip-pan blur, starburst & confetti."
+        },
+        {
+          "id": "vox-arabic-type",
+          "category": "arabic",
+          "label": "Crisp Arabic RTL Paper Headlines & Captions",
+          "status": "pass",
+          "detail": "Zero AI-garbled text; HarfBuzz-shaped Year of the Camel & Noto Kufi Arabic on torn-paper banners. Zero spoiler."
+        },
+        {
+          "id": "vox-audio-foley",
+          "category": "audio",
+          "label": "112 BPM Oud/Daf + Paper Foley & Gemini Charon VO",
+          "status": "pass",
+          "detail": "Tactile paper-slap & whip SFX locked to all 12 cuts, silence drop before verse 2b, sidechain ducked (-14.0 LUFS)."
+        },
+        {
+          "id": "vox-spec",
+          "category": "video",
+          "label": "Full HD 9:16 TikTok Editorial Master (CRF 18)",
+          "status": "pass",
+          "detail": "1080×1920 (9:16) · 30 fps · 40s · 7663 kbps"
+        }
+      ],
+      "contactSheetUrl": "/renders/rabiiyat-vox-v1/frames/contact-sheet.jpg",
+      "frameUrls": [
+        {
+          "label": "1a · Hook Scroll",
+          "timeSec": 1.1,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-01.jpg"
+        },
+        {
+          "label": "1b · Wax Seal Close",
+          "timeSec": 3.4,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-02.jpg"
+        },
+        {
+          "label": "2a · Ledger & Hourglass",
+          "timeSec": 6.2,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-03.jpg"
+        },
+        {
+          "label": "2b · Tilted Balance",
+          "timeSec": 9.6,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-04.jpg"
+        },
+        {
+          "label": "3a · Absent Hand",
+          "timeSec": 12.8,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-05.jpg"
+        },
+        {
+          "label": "3b · Split Watch Eye",
+          "timeSec": 15.9,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-06.jpg"
+        },
+        {
+          "label": "4a · Arch & Breath",
+          "timeSec": 19.3,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-07.jpg"
+        },
+        {
+          "label": "4b · Bound Scroll Freeze",
+          "timeSec": 23,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-08.jpg"
+        },
+        {
+          "label": "5a · Fractured Gold Ring",
+          "timeSec": 26.8,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-09.jpg"
+        },
+        {
+          "label": "5b · Relic Halo Payoff",
+          "timeSec": 31.2,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-10.jpg"
+        },
+        {
+          "label": "6a · Challenge Card",
+          "timeSec": 35.1,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-11.jpg"
+        },
+        {
+          "label": "6b · Full Poem Broadsheet",
+          "timeSec": 38.6,
+          "url": "/renders/rabiiyat-vox-v1/frames/kf-12.jpg"
+        }
+      ]
+    },
+    "engine": "remotion"
+  },
+  {
     "id": "remotion-obsidian-v2",
     "projectId": "remotion-obsidian",
     "projectTitle": "أبو الحظّ · Remotion (Obsidian & Gold)",

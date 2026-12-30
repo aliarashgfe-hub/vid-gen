@@ -1,0 +1,48 @@
+{
+  "masterWav": "audio/rabiiyat-vox/master_vox.wav",
+  "durationSec": 40,
+  "segments": [
+    {
+      "id": "vo_hook",
+      "text": "رَبِيعِيَّات... لُغْزٌ مِنْ بَيْتَيْن.",
+      "startSec": 0.45,
+      "durationSec": 4.15,
+      "endSec": 4.6
+    },
+    {
+      "id": "vo_l1a",
+      "text": "لَهَا فِي حَشَا الأَيَّامِ... غُرْمٌ مُؤَجَّلٌ،",
+      "startSec": 4.95,
+      "durationSec": 6.258,
+      "endSec": 11.208
+    },
+    {
+      "id": "vo_l1b",
+      "text": "يُطَالِبُهُ مَنْ غَابَ... وَالدَّهْرُ أَحْوَلُ.",
+      "startSec": 11.56,
+      "durationSec": 3.617,
+      "endSec": 15.177
+    },
+    {
+      "id": "vo_l2a",
+      "text": "تَلُوذُ بِهَا الأَنْفَاسُ... وَهْيَ رَهِينَةٌ،",
+      "startSec": 18.2,
+      "durationSec": 4.179,
+      "endSec": 22.379
+    },
+    {
+      "id": "vo_l2b",
+      "text": "عَلَى ذِمَّةٍ لَمْ تُقْضَ... وَالعَهْدُ أَطْوَلُ.",
+      "startSec": 25.35,
+      "durationSec": 5.135,
+      "endSec": 30.485
+    },
+    {
+      "id": "vo_cta",
+      "text": "مَا هِيَ؟ اُكْتُبْ تَخْمِينَكَ فِي التَّعْلِيقَاتِ.",
+      "startSec": 34.4,
+      "durationSec": 2.48,
+      "endSec": 36.88
+    }
+  ]
+}

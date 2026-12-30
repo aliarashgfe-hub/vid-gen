@@ -1,0 +1,259 @@
+{
+  "project": "rabiiyat-vox",
+  "topic": "ربيعيات | لغز من بيتين (لها في حشا الأيام غرم مؤجل)",
+  "language": "ar",
+  "aspect": "9:16",
+  "style": "collage",
+  "theme": "mesopotamian-newsprint",
+  "theme_custom": {
+    "idiom": "Mixed-media hand-cut paper collage in vintage editorial Vox-explainer broadsheet & Mesopotamian archival zine style",
+    "palette": "per-beat bold flat paper grounds: crimson #9E2B25, ochre clay #C9A25B, prussian slate #213B52, verdigris teal #2F5C58, charcoal gold #17181B, newsprint cream #F1E7D2",
+    "type_style": "composited post-render in The Year of the Camel & Noto Kufi Arabic on torn-paper banners (zero baked AI text)",
+    "finish": "heavy Ben-Day halftone dots, torn deckled & scissor-cut white borders, masking/washi tape strips, aged newsprint scraps, ink misregistration, real multi-layer drop shadows",
+    "mood": "mysterious, poetic, tactile, urgent editorial intrigue",
+    "motion_style": "punchy"
+  },
+  "arc": "hook_payoff",
+  "provider": "local_gemini_remotion",
+  "image_model": "gemini-image (generate_image 9:16)",
+  "motion_engine": "remotion-vox-local-engine (mirrors scripts/motion.py: fly_in/slap/drop/pop_settle, parallax, sway/pulse, halftone pulse, confetti, 1.2x overscan whip transitions)",
+  "motion_style": "punchy",
+  "constraints": "strict",
+  "voice": {
+    "voice_id": "Charon",
+    "language": "ar-XA",
+    "model": "gemini-3.8-flash-lite-tts",
+    "speed": 1.0
+  },
+  "music": "punchy Iraqi editorial Vox-style percussion & oud ostinato with crisp paper-slap Foley, clockwork ticks, dramatic silence drop before verse 2b, ducked under VO (-14 LUFS)",
+  "mix": { "music": 0.52, "voice": 1.28 },
+  "caption_style": "paper",
+  "captions": true,
+  "watermark": "ربيعيات · ربيع العراقي",
+  "spoiler_guard": "DO NOT reveal the riddle answer anywhere in text, voiceover, or literal visual depiction.",
+  "beats": [
+    {
+      "id": 1,
+      "title_ar": "لُغْزٌ مِنْ بَيْتَيْن",
+      "kicker_ar": "رَبِيعِيَّات",
+      "bg": "#9E2B25",
+      "bg_name": "rich deep crimson terracotta red",
+      "feel": "bold scroll-stopping intrigue, urgent archival mystery",
+      "hook": "pattern_interrupt",
+      "startSec": 0.0,
+      "endSec": 4.85,
+      "narration": "رَبِيعِيَّات... لُغْزٌ مِنْ بَيْتَيْن.",
+      "shots": [
+        {
+          "id": "a",
+          "startSec": 0.0,
+          "endSec": 2.45,
+          "dur": 2.45,
+          "title": true,
+          "shot_size": "WIDE",
+          "camera_move": "push_in",
+          "scene": "an antique brass magnifying glass hovering over a torn parchment scroll sealed with red wax, a vintage hand-cut quill pen, a classical Mesopotamian clay seal stamp, fragments of torn cream paper and masking tape, crisp black-and-white halftone starburst rays behind",
+          "element_motion": "wax-sealed scroll pops in with paper snap, brass magnifier slides over scroll, masking tape corners flutter, halftone rays pulse subtly, geometric scraps drift outward",
+          "image": "/assets/rabiiyat-vox/b1a.jpg"
+        },
+        {
+          "id": "b",
+          "startSec": 2.45,
+          "endSec": 4.85,
+          "dur": 2.40,
+          "title": false,
+          "shot_size": "CLOSE",
+          "camera_move": "parallax",
+          "scene": "close cut-in of a cracked crimson wax seal, a torn edge of blank aged ledger paper, a vintage brass skeleton key tied with black-and-gold thread, and two pointing vintage engraved fingers framing the center",
+          "element_motion": "key swings on thread with rigid pivot, engraved hands slide inward in opposite parallax, paper confetti specks drift diagonally",
+          "image": "/assets/rabiiyat-vox/b1b.jpg"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title_ar": "غُرْمٌ مُؤَجَّلٌ",
+      "kicker_ar": "لَهَا فِي حَشَا الأَيَّامِ",
+      "bg": "#C9A25B",
+      "bg_name": "warm aged ochre clay sand",
+      "feel": "ancient weight, deferred debt buried inside passing days",
+      "startSec": 4.85,
+      "endSec": 11.45,
+      "narration": "لَهَا فِي حَشَا الأَيَّامِ... غُرْمٌ مُؤَجَّلٌ،",
+      "shots": [
+        {
+          "id": "a",
+          "startSec": 4.85,
+          "endSec": 8.15,
+          "dur": 3.30,
+          "title": true,
+          "shot_size": "EST_WIDE",
+          "camera_move": "pan",
+          "scene": "stacked torn calendar pages fanning open like ribs revealing a glowing antique brass hourglass tucked inside, flanked by Mesopotamian carved clay tablets, ledger receipts with stamped ink bars, vintage brass coins, torn red zigzag strips",
+          "element_motion": "calendar ribs spread apart gently, hourglass settles with drop bounce, coins scatter across corners, zigzag paper strip slides in from left",
+          "image": "/assets/rabiiyat-vox/b2a.jpg"
+        },
+        {
+          "id": "b",
+          "startSec": 8.15,
+          "endSec": 11.45,
+          "dur": 3.30,
+          "title": false,
+          "shot_size": "CLOSE",
+          "camera_move": "tilt",
+          "scene": "close cut-in of an engraved vintage brass balance scale tilted heavily on one side with dark stone weights, torn ledger paper corners pinned with washi tape, cascading sand grains cut out in cream paper dots",
+          "element_motion": "scale beam rocks rigidly, paper sand dots cascade downward, ink stamp ring slaps in",
+          "image": "/assets/rabiiyat-vox/b2b.jpg"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title_ar": "وَالدَّهْرُ أَحْوَلُ",
+      "kicker_ar": "يُطَالِبُهُ مَنْ غَابَ",
+      "bg": "#213B52",
+      "bg_name": "deep prussian slate blue",
+      "feel": "uncanny tension, absent demand, distorted skewed time",
+      "startSec": 11.45,
+      "endSec": 17.85,
+      "narration": "يُطَالِبُهُ مَنْ غَابَ... وَالدَّهْرُ أَحْوَلُ.",
+      "shots": [
+        {
+          "id": "a",
+          "startSec": 11.45,
+          "endSec": 14.65,
+          "dur": 3.20,
+          "title": true,
+          "shot_size": "WIDE",
+          "camera_move": "parallax",
+          "scene": "an empty vintage cloaked silhouette cut-out with a long reaching shadow-hand, flanked by two mismatched misaligned antique pocket watches and brass astrolabe rings, crimson directional paper arrows pointing inward, halftone cloud scraps",
+          "element_motion": "shadow hand slides toward center, astrolabe rings pivot counter-clockwise rigidly, red paper arrows snap onto targets",
+          "image": "/assets/rabiiyat-vox/b3a.jpg"
+        },
+        {
+          "id": "b",
+          "startSec": 14.65,
+          "endSec": 17.85,
+          "dur": 3.20,
+          "title": false,
+          "shot_size": "DETAIL",
+          "camera_move": "pull_out",
+          "scene": "surreal editorial cut-in of a split vintage brass pocket watch face slightly offset like double vision, antique brass spectacles with misaligned lenses, black-and-white halftone striped eye cut-out peeking between torn blue paper strips",
+          "element_motion": "offset watch halves vibrate subtly on tick, halftone strips shift apart revealing eye, golden triangle scraps drift",
+          "image": "/assets/rabiiyat-vox/b3b.jpg"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title_ar": "وَهْيَ رَهِينَةٌ",
+      "kicker_ar": "تَلُوذُ بِهَا الأَنْفَاسُ",
+      "bg": "#2F5C58",
+      "bg_name": "muted antique verdigris teal",
+      "feel": "hushed sanctuary, captive breath held inside silence",
+      "startSec": 17.85,
+      "endSec": 24.95,
+      "narration": "تَلُوذُ بِهَا الأَنْفَاسُ... وَهْيَ رَهِينَةٌ،",
+      "shots": [
+        {
+          "id": "a",
+          "startSec": 17.85,
+          "endSec": 21.40,
+          "dur": 3.55,
+          "title": true,
+          "shot_size": "MEDIUM",
+          "camera_move": "push_in",
+          "scene": "an engraved antique Islamic pointed stone arch doorway cut-out filled with layered cream curling smoke plumes and delicate floating feathers representing breath, surrounded by delicate brass lantern paper cut-outs and taped parchment edges",
+          "element_motion": "paper feathers rise and sway gently, smoke layers drift upward at staggered speeds, brass lantern swings slightly",
+          "image": "/assets/rabiiyat-vox/b4a.jpg"
+        },
+        {
+          "id": "b",
+          "startSec": 21.40,
+          "endSec": 24.95,
+          "dur": 3.55,
+          "title": false,
+          "shot_size": "CLOSE",
+          "camera_move": "static",
+          "scene": "close dramatic cut-in of a vintage rolled parchment scroll bound tightly with crimson silk thread and a heavy antique iron padlock resting on black halftone shadows, fragile paper feather caught under the cord, generous breathing space",
+          "element_motion": "almost still breath freeze before climax, subtle shadow pulse and tiny paper grain shimmer",
+          "image": "/assets/rabiiyat-vox/b4b.jpg"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title_ar": "وَالعَهْدُ أَطْوَلُ",
+      "kicker_ar": "عَلَى ذِمَّةٍ لَمْ تُقْضَ",
+      "bg": "#17181B",
+      "bg_name": "deep matte obsidian charcoal with gold foil",
+      "feel": "monumental climax, unclosed eternal covenant in gold and ink",
+      "startSec": 24.95,
+      "endSec": 33.80,
+      "narration": "عَلَى ذِمَّةٍ لَمْ تُقْضَ... وَالعَهْدُ أَطْوَلُ.",
+      "shots": [
+        {
+          "id": "a",
+          "startSec": 24.95,
+          "endSec": 29.40,
+          "dur": 4.45,
+          "title": true,
+          "shot_size": "WIDE",
+          "camera_move": "tilt",
+          "scene": "a dramatic fractured champagne-gold foil ring with a bold unclosed gap at the top, flanked by torn cream newsprint rays, an antique engraved brass compass, red wax stamp impressions, and gold ribbon scraps fluttering across matte charcoal paper",
+          "element_motion": "gold foil ring settles with strong drop shadow, compass needle trembles, gold paper confetti flecks radiate outward",
+          "image": "/assets/rabiiyat-vox/b5a.jpg"
+        },
+        {
+          "id": "b",
+          "startSec": 29.40,
+          "endSec": 33.80,
+          "dur": 4.40,
+          "title": false,
+          "shot_size": "EST_WIDE",
+          "camera_move": "pull_out",
+          "scene": "wide epic editorial collage combining miniature paper cut-out echoes from the journey: broken gold circle, stacked clay tablet fragments, open hourglass, brass key, and feather arranged in a radiant circular halo on matte charcoal paper with warm gold starburst rays",
+          "element_motion": "radial gold starburst rotates slowly, all symbolic paper cut-outs breathe in parallax harmony, subtle dust shimmer",
+          "image": "/assets/rabiiyat-vox/b5b.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title_ar": "مَا هِيَ؟",
+      "kicker_ar": "اُكْتُبْ تَخْمِينَكَ",
+      "bg": "#F1E7D2",
+      "bg_name": "warm archival newsprint cream",
+      "feel": "crisp editorial front-page challenge, inviting comments and replay",
+      "startSec": 33.80,
+      "endSec": 40.00,
+      "narration": "مَا هِيَ؟ اُكْتُبْ تَخْمِينَكَ فِي التَّعْلِيقَاتِ.",
+      "shots": [
+        {
+          "id": "a",
+          "startSec": 33.80,
+          "endSec": 36.90,
+          "dur": 3.10,
+          "title": true,
+          "shot_size": "MEDIUM",
+          "camera_move": "parallax",
+          "scene": "editorial vintage front-page collage with a large torn blank cream paper central card framed by masking tape, a bold crimson cut-out question-mark-like curved brass horn accent without readable letters, an antique fountain pen nib, wax stamp, red zigzags, and halftone dots along edges",
+          "element_motion": "central card snaps cleanly onto desk, fountain pen slides to bottom corner, geometric accents gently bob",
+          "image": "/assets/rabiiyat-vox/b6a.jpg"
+        },
+        {
+          "id": "b",
+          "startSec": 36.90,
+          "endSec": 40.00,
+          "dur": 3.10,
+          "title": false,
+          "shot_size": "WIDE",
+          "camera_move": "static",
+          "scene": "clean minimal vintage broadsheet frame border of torn newsprint corners, subtle gold foil rule lines, two tiny terracotta masking tape pieces in diagonal corners, generous empty flat warm newsprint cream paper center designed to frame the full four-line Arabic riddle poem cleanly",
+          "element_motion": "static confident lockup with tiny paper-grain breath and subtle shadow settle for replay loop",
+          "image": "/assets/rabiiyat-vox/b6b.jpg"
+        }
+      ]
+    }
+  ]
+}
