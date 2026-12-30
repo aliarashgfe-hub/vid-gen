@@ -1,494 +1,224 @@
-import { useCallback, useEffect, useState } from 'react';
-import {
-  Box,
-  Clapperboard,
-  Film,
-  Layers,
-  Languages,
-  Loader2,
-  Play,
-  Sparkles,
-} from 'lucide-react';
-import type {
-  ProductionProject,
-  RenderJob,
-  SkillEntry,
-  SystemHealth,
-  VoiceoverAsset,
-} from './shared/types.ts';
-import { ArabicLabView } from './components/ArabicLabView.tsx';
-import { BriefAndPipelineView } from './components/BriefAndPipelineView.tsx';
-import { HyperFramesSkillsView } from './components/HyperFramesSkillsView.tsx';
-import { MotionEngineView } from './components/MotionEngineView.tsx';
-import { RenderQaView } from './components/RenderQaView.tsx';
-import { StudioPreview } from './components/StudioPreview.tsx';
+import { useRef, useState } from 'react';
+import { Download, Pause, Play } from 'lucide-react';
 
-type NavTab = 'motion' | 'studio' | 'arabic' | 'render' | 'skills';
+const VIDEO_SRC = '/renders/rabiiyat-vox-v1/output.mp4';
+const POSTER_SRC = '/renders/rabiiyat-vox-v1/frames/kf-01.jpg';
+
+const SHOTS = [
+  { id: '1a', label: '01 · الافتتاح', timeSec: 0.9, thumb: '/renders/rabiiyat-vox-v1/frames/kf-01.jpg' },
+  { id: '1b', label: '02 · الختم', timeSec: 3.1, thumb: '/renders/rabiiyat-vox-v1/frames/kf-02.jpg' },
+  { id: '2a', label: '03 · حشا الأيام', timeSec: 5.8, thumb: '/renders/rabiiyat-vox-v1/frames/kf-03.jpg' },
+  { id: '2b', label: '04 · الميزان', timeSec: 9.2, thumb: '/renders/rabiiyat-vox-v1/frames/kf-04.jpg' },
+  { id: '3a', label: '05 · مَن غاب', timeSec: 12.6, thumb: '/renders/rabiiyat-vox-v1/frames/kf-05.jpg' },
+  { id: '3b', label: '06 · الدهر أحول', timeSec: 15.8, thumb: '/renders/rabiiyat-vox-v1/frames/kf-06.jpg' },
+  { id: '4a', label: '07 · الأنفاس', timeSec: 19.2, thumb: '/renders/rabiiyat-vox-v1/frames/kf-07.jpg' },
+  { id: '4b', label: '08 · الرهينة', timeSec: 22.8, thumb: '/renders/rabiiyat-vox-v1/frames/kf-08.jpg' },
+  { id: '5a', label: '09 · العقدة', timeSec: 26.5, thumb: '/renders/rabiiyat-vox-v1/frames/kf-09.jpg' },
+  { id: '5b', label: '10 · والعهد أطول', timeSec: 31.0, thumb: '/renders/rabiiyat-vox-v1/frames/kf-10.jpg' },
+  { id: '6a', label: '11 · ما هي؟', timeSec: 35.0, thumb: '/renders/rabiiyat-vox-v1/frames/kf-11.jpg' },
+  { id: '6b', label: '12 · القصيدة', timeSec: 38.2, thumb: '/renders/rabiiyat-vox-v1/frames/kf-12.jpg' },
+] as const;
+
+const POEM_LINES = [
+  'لَهَا فِي حَشَا الأَيَّامِ غُرْمٌ مُؤَجَّلُ',
+  'يُطَالِبُهُ مَنْ غَابَ، وَالدَّهْرُ أَحْوَلُ',
+  'تَلُوذُ بِهَا الأَنْفَاسُ وَهْيَ رَهِينَةٌ',
+  'عَلَى ذِمَّةٍ لَمْ تُقْضَ، وَالعَهْدُ أَطْوَلُ',
+] as const;
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState<NavTab>('motion');
-  const [health, setHealth] = useState<SystemHealth | null>(null);
-  const [skills, setSkills] = useState<SkillEntry[]>([]);
-  const [projects, setProjects] = useState<ProductionProject[]>([]);
-  const [project, setProject] = useState<ProductionProject | null>(null);
-  const [jobs, setJobs] = useState<RenderJob[]>([]);
-  const [activeJobId, setActiveJobId] = useState<string | null>(null);
-  const [errorBanner, setErrorBanner] = useState<string | null>(null);
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [activeShotId, setActiveShotId] = useState<string>('1a');
+  const [loadError, setLoadError] = useState(false);
 
-  const [isLoading, setIsLoading] = useState(true);
-  const [isGenerating, setIsGenerating] = useState(false);
-  const [isSaving, setIsSaving] = useState(false);
-  const [isStartingRender, setIsStartingRender] = useState(false);
-
-  const loadBootstrap = useCallback(async () => {
-    setIsLoading(true);
-    try {
-      const [hRes, sRes, pRes, jRes] = await Promise.all([
-        fetch('/api/health'),
-        fetch('/api/skills'),
-        fetch('/api/projects'),
-        fetch('/api/renders'),
-      ]);
-      const hData = (await hRes.json()) as SystemHealth;
-      const sData = (await sRes.json()) as { skills: SkillEntry[] };
-      const pData = (await pRes.json()) as { projects: ProductionProject[] };
-      const jData = (await jRes.json()) as { jobs: RenderJob[] };
-
-      setHealth(hData);
-      setSkills(sData.skills ?? []);
-      setProjects(pData.projects ?? []);
-      if (pData.projects?.length > 0) {
-        setProject(pData.projects[0]);
-      }
-      setJobs(jData.jobs ?? []);
-      if (jData.jobs?.length > 0) {
-        setActiveJobId(jData.jobs[0].id);
-      }
-    } catch (err) {
-      setErrorBanner(err instanceof Error ? err.message : 'Failed to connect to studio server');
-    } finally {
-      setIsLoading(false);
-    }
-  }, []);
-
-  useEffect(() => {
-    void loadBootstrap();
-  }, [loadBootstrap]);
-
-  // Poll active in-progress render job cleanly
-  useEffect(() => {
-    const target = jobs.find((j) => j.id === activeJobId);
-    const hasRunning =
-      jobs.some((j) => !['completed', 'failed'].includes(j.status)) ||
-      (target && !['completed', 'failed'].includes(target.status));
-
-    if (!hasRunning) return;
-
-    const timer = window.setInterval(async () => {
-      try {
-        const res = await fetch('/api/renders');
-        const data = (await res.json()) as { jobs: RenderJob[] };
-        setJobs(data.jobs ?? []);
-      } catch {
-        // Ignore transient poll errors
-      }
-    }, 1200);
-
-    return () => window.clearInterval(timer);
-  }, [jobs, activeJobId]);
-
-  const handleSaveProject = async () => {
-    if (!project) return;
-    setIsSaving(true);
-    setErrorBanner(null);
-    try {
-      const res = await fetch(`/api/projects/${encodeURIComponent(project.id)}`, {
-        method: 'PUT',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ project }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || 'Failed to save project');
-      setProject(data.project as ProductionProject);
-      setProjects((prev) => prev.map((p) => (p.id === data.project.id ? data.project : p)));
-    } catch (err) {
-      setErrorBanner(err instanceof Error ? err.message : 'Failed to save project');
-    } finally {
-      setIsSaving(false);
+  const togglePlay = () => {
+    const v = videoRef.current;
+    if (!v) return;
+    if (v.paused) {
+      void v.play().catch(() => undefined);
+    } else {
+      v.pause();
     }
   };
 
-  const handleGeneratePipeline = async () => {
-    if (!project) return;
-    setIsGenerating(true);
-    setErrorBanner(null);
-    try {
-      const res = await fetch('/api/pipeline/generate', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ projectId: project.id, brief: project.brief }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || 'AI generation failed');
-      const next = data.project as ProductionProject;
-      setProject(next);
-      setProjects((prev) => {
-        const exists = prev.some((p) => p.id === next.id);
-        return exists ? prev.map((p) => (p.id === next.id ? next : p)) : [next, ...prev];
-      });
-    } catch (err) {
-      setErrorBanner(err instanceof Error ? err.message : 'AI generation failed');
-    } finally {
-      setIsGenerating(false);
+  const jumpToShot = (shot: (typeof SHOTS)[number]) => {
+    const v = videoRef.current;
+    setActiveShotId(shot.id);
+    if (!v) return;
+    v.currentTime = shot.timeSec;
+    void v.play().catch(() => undefined);
+    v.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+
+  const handleTimeUpdate = () => {
+    const v = videoRef.current;
+    if (!v) return;
+    const t = v.currentTime;
+    let current: string = SHOTS[0].id;
+    for (const s of SHOTS) {
+      if (t >= s.timeSec - 0.6) current = s.id;
     }
-  };
-
-  const handleStartRender = async () => {
-    if (!project) return;
-    setIsStartingRender(true);
-    setErrorBanner(null);
-    try {
-      const res = await fetch('/api/render', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ projectId: project.id, project }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || 'Failed to queue render');
-      const job = data.job as RenderJob;
-      setJobs((prev) => [job, ...prev]);
-      setActiveJobId(job.id);
-      setActiveTab('render');
-    } catch (err) {
-      setErrorBanner(err instanceof Error ? err.message : 'Failed to queue render');
-    } finally {
-      setIsStartingRender(false);
-    }
-  };
-
-  const handleRetryJob = async (jobId: string) => {
-    setErrorBanner(null);
-    try {
-      const res = await fetch(`/api/render/${encodeURIComponent(jobId)}/retry`, {
-        method: 'POST',
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || 'Retry failed');
-      const job = data.job as RenderJob;
-      setJobs((prev) => [job, ...prev]);
-      setActiveJobId(job.id);
-    } catch (err) {
-      setErrorBanner(err instanceof Error ? err.message : 'Retry failed');
-    }
-  };
-
-  const handleVoiceoverGenerated = (asset: VoiceoverAsset) => {
-    setProject((prev) =>
-      prev
-        ? {
-            ...prev,
-            voiceover: asset,
-            brief: { ...prev.brief, enableVoiceover: true },
-          }
-        : prev,
-    );
-  };
-
-  const activeJob = jobs.find((j) => j.id === activeJobId) ?? jobs[0];
-  const latestCompletedForProject = jobs.find(
-    (j) => j.status === 'completed' && j.projectId === project?.id,
-  );
-
-  const navItems: Array<{ id: NavTab; label: string; icon: typeof Clapperboard }> = [
-    { id: 'motion', label: 'Motion Engine', icon: Box },
-    { id: 'studio', label: 'Production Studio', icon: Clapperboard },
-    { id: 'arabic', label: 'Arabic Engine', icon: Languages },
-    { id: 'render', label: 'Render & QA', icon: Film },
-    { id: 'skills', label: 'HyperFrames & Skills', icon: Layers },
-  ];
-
-  const tabTitles: Record<NavTab, string> = {
-    motion: 'Cinematic Motion Engine',
-    studio: 'Production Studio',
-    arabic: 'Arabic Typography Engine',
-    render: 'Render Queue & Quality Assurance',
-    skills: 'HyperFrames & Motion Skills',
+    if (current !== activeShotId) setActiveShotId(current);
   };
 
   return (
-    <div className="min-h-screen flex bg-[#0B0D10] text-[#F4F1EA]">
-      {/* Fixed SaaS Studio Sidebar */}
-      <aside className="hidden lg:flex w-64 shrink-0 flex-col border-r border-white/[0.08] bg-[#0E1014]">
-        <div className="px-6 py-5 border-b border-white/[0.08]">
-          <div className="font-display text-lg font-semibold tracking-tight text-[#F4F1EA] whitespace-nowrap">
-            Qalam Studio
+    <div
+      dir="rtl"
+      className="min-h-screen bg-[#111214] text-[#F1E7D2] selection:bg-[#D4B062]/30 selection:text-[#FAF3E3]"
+    >
+      {/* Minimal Header */}
+      <header className="border-b border-[#F1E7D2]/10 bg-[#111214]/95">
+        <div className="max-w-5xl mx-auto px-5 h-14 flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <span className="w-2.5 h-2.5 bg-[#9E2B25] inline-block" />
+            <span className="font-arabic-display font-bold text-base text-[#FAF3E3]">
+              رَبِيعِيَّات · رَبِيع العِرَاقِي
+            </span>
           </div>
-          <div className="text-[11px] text-[#9BA1AB] mt-0.5">Arabic Ad Film Production</div>
+          <span className="text-xs font-mono-tabular text-[#D4B062]" dir="ltr">
+            9:16 · 0:40
+          </span>
         </div>
+      </header>
 
-        <nav className="flex-1 px-3 py-4 space-y-1">
-          {navItems.map((item) => {
-            const Icon = item.icon;
-            const active = activeTab === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => setActiveTab(item.id)}
-                className={`w-full flex items-center gap-3 px-3.5 py-2.5 text-sm font-medium rounded-lg transition-colors whitespace-nowrap ${
-                  active
-                    ? 'bg-[#191D25] text-[#F4F1EA]'
-                    : 'text-[#9BA1AB] hover:text-[#F4F1EA] hover:bg-white/[0.03]'
-                }`}
+      {/* Main Screening Stage */}
+      <main className="max-w-5xl mx-auto px-5 py-8 md:py-12 space-y-12">
+        <section className="grid grid-cols-1 md:grid-cols-[minmax(0,390px)_1fr] gap-8 md:gap-12 items-center">
+          {/* Vertical 9:16 Video Player */}
+          <div className="mx-auto w-full max-w-[390px]">
+            <div className="relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-[#17181B] border border-[#D4B062]/30 shadow-[0_24px_60px_rgba(0,0,0,0.65)]">
+              <video
+                ref={videoRef}
+                src={VIDEO_SRC}
+                poster={POSTER_SRC}
+                controls
+                playsInline
+                preload="auto"
+                onPlay={() => setIsPlaying(true)}
+                onPause={() => setIsPlaying(false)}
+                onEnded={() => setIsPlaying(false)}
+                onTimeUpdate={handleTimeUpdate}
+                onError={() => setLoadError(true)}
+                className="w-full h-full object-contain bg-[#17181B]"
               >
-                <Icon className={`w-4 h-4 shrink-0 ${active ? 'text-[#E6B86A]' : ''}`} />
-                <span>{item.label}</span>
-              </button>
-            );
-          })}
-        </nav>
+                <source src={VIDEO_SRC} type="video/mp4" />
+              </video>
 
-        {/* Honest Environment Summary */}
-        {health && (
-          <div className="p-5 border-t border-white/[0.08] space-y-2 text-[11px] text-[#9BA1AB]">
-            <div className="text-[#D8D3C9] font-medium">Runtime Capabilities</div>
-            <div className="flex justify-between">
-              <span>FFmpeg</span>
-              <span className="font-mono-tabular text-[#F4F1EA]">
-                {health.ffmpegAvailable ? health.ffmpegVersion.split('-')[0] : 'Missing'}
-              </span>
-            </div>
-            <div className="flex justify-between">
-              <span>HyperFrames WebGL</span>
-              <span className="text-[#F4F1EA]">
-                {health.browserBinaryFound ? 'Ready' : 'Missing'}
-              </span>
-            </div>
-            <div className="flex justify-between">
-              <span>HarfBuzz / FriBidi</span>
-              <span className="text-[#F4F1EA]">
-                {health.harfbuzzEnabled && health.fribidiEnabled ? 'Active' : 'Missing'}
-              </span>
-            </div>
-            <div className="flex justify-between">
-              <span>Installed Skills</span>
-              <span className="font-mono-tabular text-[#F4F1EA]">{health.skillsCount}</span>
-            </div>
-            <div className="flex justify-between">
-              <span>Arabic Fonts</span>
-              <span className="font-mono-tabular text-[#F4F1EA]">{health.arabicFonts.length}</span>
-            </div>
-            <div className="flex justify-between">
-              <span>Git Remote</span>
-              <span className="text-[#F4F1EA]">
-                {health.gitConnected ? 'Connected' : 'Local Only'}
-              </span>
-            </div>
-          </div>
-        )}
-      </aside>
-
-      {/* Main Column */}
-      <div className="flex-1 flex flex-col min-w-0">
-        {/* Clean Single-Row Top Bar */}
-        <header className="h-16 px-6 flex items-center justify-between gap-6 border-b border-white/[0.08] bg-[#0E1014]/90 backdrop-blur-sm sticky top-0 z-20">
-          <div className="flex items-center gap-3 text-sm min-w-0">
-            <span className="lg:hidden font-display font-semibold text-[#F4F1EA] whitespace-nowrap">
-              Qalam Studio
-            </span>
-            <span className="hidden lg:inline text-[#9BA1AB] whitespace-nowrap">Projects</span>
-            <span className="hidden lg:inline text-[#9BA1AB]" aria-hidden="true">/</span>
-            <span className="hidden lg:inline text-[#9BA1AB] truncate font-arabic-display" dir="rtl">
-              {project ? project.brief.brandNameAr : 'Campaign'}
-            </span>
-            <span className="hidden lg:inline text-[#9BA1AB]" aria-hidden="true">/</span>
-            <h1 className="font-semibold text-[#F4F1EA] truncate whitespace-nowrap">
-              {tabTitles[activeTab]}
-            </h1>
-          </div>
-
-          <div className="flex items-center gap-3 shrink-0">
-            <button
-              type="button"
-              onClick={() => void handleStartRender()}
-              disabled={!project || isStartingRender}
-              className="flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-lg bg-[#E6B86A] text-[#111214] hover:bg-[#efc680] disabled:opacity-50 transition-colors whitespace-nowrap shrink-0"
-            >
-              {isStartingRender ? (
-                <Loader2 className="w-3.5 h-3.5 animate-spin" />
-              ) : (
-                <Play className="w-3.5 h-3.5" />
+              {!isPlaying && !loadError && (
+                <button
+                  type="button"
+                  onClick={togglePlay}
+                  aria-label="تشغيل الفيديو"
+                  className="absolute inset-0 flex items-center justify-center bg-black/20 hover:bg-black/30 transition-colors cursor-pointer"
+                >
+                  <span className="w-16 h-16 rounded-full bg-[#9E2B25] text-[#FAF3E3] border-2 border-[#FAF3E3] flex items-center justify-center shadow-[0_12px_30px_rgba(0,0,0,0.55)]">
+                    <Play className="w-7 h-7 fill-current mr-0.5" />
+                  </span>
+                </button>
               )}
-              Render MP4
-            </button>
-          </div>
-        </header>
 
-        {/* Mobile Tab Switcher */}
-        <div className="flex lg:hidden items-center gap-1 px-4 py-2 border-b border-white/[0.08] bg-[#0E1014] overflow-x-auto">
-          {navItems.map((item) => (
-            <button
-              key={item.id}
-              type="button"
-              onClick={() => setActiveTab(item.id)}
-              className={`px-3 py-1.5 text-xs font-medium rounded-md whitespace-nowrap shrink-0 ${
-                activeTab === item.id ? 'bg-[#1C212A] text-[#F4F1EA]' : 'text-[#9BA1AB]'
-              }`}
-            >
-              {item.label}
-            </button>
-          ))}
-        </div>
-
-        {/* Viewport Content */}
-        <main className="flex-1 p-6 lg:p-8 max-w-[1440px] w-full mx-auto space-y-6">
-          {errorBanner && (
-            <div className="flex items-center justify-between gap-4 px-4 py-3 rounded-lg bg-red-950/30 border border-red-500/30 text-xs text-red-200">
-              <span>{errorBanner}</span>
-              <button
-                type="button"
-                onClick={() => setErrorBanner(null)}
-                className="text-red-300 hover:text-white whitespace-nowrap"
-              >
-                Dismiss
-              </button>
-            </div>
-          )}
-
-          {isLoading || !project ? (
-            <div className="py-24 flex flex-col items-center justify-center gap-3 text-sm text-[#9BA1AB]">
-              <Loader2 className="w-5 h-5 animate-spin text-[#E6B86A]" />
-              <span>Loading Qalam Studio workspace...</span>
-            </div>
-          ) : (
-            <>
-              {activeTab === 'motion' && <MotionEngineView project={project} health={health} />}
-
-              {activeTab === 'studio' && (
-                <div className="space-y-8">
-                  {/* Hero Stage Split */}
-                  <div className="grid grid-cols-1 xl:grid-cols-[1fr_420px] gap-6 items-stretch">
-                    <StudioPreview
-                      project={project}
-                      latestJob={latestCompletedForProject}
-                      onJumpToRender={() => setActiveTab('render')}
-                    />
-
-                    {/* Editorial Campaign Summary Rail */}
-                    <div className="border border-white/[0.08] bg-[#12151A] rounded-xl p-6 flex flex-col justify-between gap-6">
-                      <div className="space-y-5">
-                        <div className="space-y-1.5">
-                          <div className="text-xs text-[#9BA1AB]">
-                            {project.brief.brandNameEn || 'Campaign'} · {project.script.dialectLabel}
-                          </div>
-                          <h2
-                            className="text-2xl font-bold text-[#F4F1EA] leading-snug font-arabic-display text-balance"
-                            dir="rtl"
-                          >
-                            {project.concept.conceptTitle}
-                          </h2>
-                          <p className="text-sm text-[#9BA1AB] leading-relaxed font-arabic-body" dir="rtl">
-                            {project.concept.bigIdea}
-                          </p>
-                        </div>
-
-                        <dl className="divide-y divide-white/[0.06] text-xs border-t border-white/[0.08] pt-2">
-                          <div className="py-2.5 flex justify-between gap-3">
-                            <dt className="text-[#9BA1AB]">Format</dt>
-                            <dd className="text-[#F4F1EA] font-mono-tabular">
-                              {project.brief.format} · {project.brief.fps} fps
-                            </dd>
-                          </div>
-                          <div className="py-2.5 flex justify-between gap-3">
-                            <dt className="text-[#9BA1AB]">Scenes</dt>
-                            <dd className="text-[#F4F1EA] font-mono-tabular">
-                              {project.scenes.length} scenes
-                            </dd>
-                          </div>
-                          <div className="py-2.5 flex justify-between gap-3">
-                            <dt className="text-[#9BA1AB]">Typography</dt>
-                            <dd className="text-[#F4F1EA]">{project.visual.titleFont}</dd>
-                          </div>
-                          <div className="py-2.5 flex justify-between gap-3">
-                            <dt className="text-[#9BA1AB]">Motion Personality</dt>
-                            <dd className="text-[#F4F1EA]">{project.motion.personality}</dd>
-                          </div>
-                          <div className="py-2.5 flex justify-between gap-3">
-                            <dt className="text-[#9BA1AB]">Render Engine</dt>
-                            <dd className="text-[#F4F1EA]">FFmpeg · HarfBuzz · libass</dd>
-                          </div>
-                        </dl>
-                      </div>
-
-                      <div className="space-y-2.5 pt-4 border-t border-white/[0.08]">
-                        <button
-                          type="button"
-                          onClick={() => void handleGeneratePipeline()}
-                          disabled={isGenerating}
-                          className="w-full flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-semibold rounded-lg border border-white/[0.14] text-[#F4F1EA] hover:bg-white/[0.05] disabled:opacity-50 transition-colors"
-                        >
-                          {isGenerating ? (
-                            <Loader2 className="w-3.5 h-3.5 animate-spin" />
-                          ) : (
-                            <Sparkles className="w-3.5 h-3.5 text-[#E6B86A]" />
-                          )}
-                          {isGenerating ? 'Generating Concept & Script...' : 'Run AI Directors'}
-                        </button>
-                        {projects.length > 1 && (
-                          <select
-                            value={project.id}
-                            onChange={(e) => {
-                              const found = projects.find((p) => p.id === e.target.value);
-                              if (found) setProject(found);
-                            }}
-                            aria-label="Switch campaign project"
-                            className="w-full px-3 py-2 text-xs bg-[#0B0D10] border border-white/[0.1] rounded-lg text-[#D8D3C9]"
-                          >
-                            {projects.map((p) => (
-                              <option key={p.id} value={p.id}>
-                                {p.brief.brandNameAr} — {p.concept.conceptTitle}
-                              </option>
-                            ))}
-                          </select>
-                        )}
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Full Multi-Stage Production Pipeline Editor */}
-                  <BriefAndPipelineView
-                    project={project}
-                    onUpdateProject={setProject}
-                    onGeneratePipeline={handleGeneratePipeline}
-                    isGenerating={isGenerating}
-                    onSaveProject={handleSaveProject}
-                    isSaving={isSaving}
-                  />
+              {loadError && (
+                <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 p-6 text-center bg-[#17181B] text-[#F1E7D2]">
+                  <p className="text-sm">تعذّر تشغيل الفيديو داخل المتصفح.</p>
+                  <a
+                    href={VIDEO_SRC}
+                    download="rabiiyat-vox.mp4"
+                    className="px-4 py-2 rounded-lg bg-[#D4B062] text-[#17181B] text-sm font-bold"
+                  >
+                    تحميل الملف مباشرة
+                  </a>
                 </div>
               )}
+            </div>
+          </div>
 
-              {activeTab === 'arabic' && <ArabicLabView health={health} />}
+          {/* Clean Editorial Info & Controls */}
+          <div className="space-y-7 text-center md:text-right">
+            <div className="space-y-3">
+              <div className="inline-block px-3 py-1 bg-[#9E2B25] text-[#FAF3E3] text-xs font-arabic-display font-bold">
+                رَبِيعِيَّات
+              </div>
+              <h1 className="font-arabic-display text-3xl sm:text-4xl font-extrabold text-[#FAF3E3] leading-tight">
+                لُغْزٌ مِنْ بَيْتَيْن
+              </h1>
+            </div>
 
-              {activeTab === 'render' && (
-                <RenderQaView
-                  project={project}
-                  jobs={jobs}
-                  activeJob={activeJob}
-                  onSelectJob={setActiveJobId}
-                  onStartRender={handleStartRender}
-                  onRetryJob={handleRetryJob}
-                  isStartingRender={isStartingRender}
-                  onVoiceoverGenerated={handleVoiceoverGenerated}
-                />
-              )}
+            <div className="border-r-2 border-[#D4B062] pr-5 py-1 space-y-2.5">
+              {POEM_LINES.map((line, i) => (
+                <p
+                  key={i}
+                  className={`font-arabic-display text-lg sm:text-xl leading-relaxed ${
+                    i === 3 ? 'text-[#D4B062] font-bold' : 'text-[#F1E7D2]'
+                  }`}
+                >
+                  {line}
+                </p>
+              ))}
+            </div>
 
-              {activeTab === 'skills' && (
-                <HyperFramesSkillsView project={project} skills={skills} />
-              )}
-            </>
-          )}
-        </main>
-      </div>
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-2">
+              <button
+                type="button"
+                onClick={togglePlay}
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#9E2B25] hover:bg-[#b2322b] text-[#FAF3E3] font-arabic-display font-bold text-sm transition-colors cursor-pointer"
+              >
+                {isPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4 fill-current" />}
+                {isPlaying ? 'إيقاف مؤقت' : 'تشغيل الفيديو'}
+              </button>
+
+              <a
+                href={VIDEO_SRC}
+                download="rabiiyat-vox.mp4"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-lg border border-[#D4B062]/60 text-[#FAF3E3] hover:bg-[#D4B062]/15 font-arabic-display font-bold text-sm transition-colors"
+              >
+                <Download className="w-4 h-4 text-[#D4B062]" />
+                تحميل MP4
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* 12-Shot Interactive Jump Grid */}
+        <section className="space-y-4 pt-6 border-t border-[#F1E7D2]/10">
+          <div className="flex items-center justify-between">
+            <h2 className="font-arabic-display font-bold text-base text-[#FAF3E3]">
+              لقطات الفيديو (12 لوحة)
+            </h2>
+            <span className="text-xs text-[#F1E7D2]/60">اضغط على أي لقطة للانتقال إليها</span>
+          </div>
+
+          <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3">
+            {SHOTS.map((shot) => {
+              const isActive = shot.id === activeShotId;
+              return (
+                <button
+                  key={shot.id}
+                  type="button"
+                  onClick={() => jumpToShot(shot)}
+                  className={`group text-right rounded-lg overflow-hidden border transition-all cursor-pointer bg-[#17181B] ${
+                    isActive
+                      ? 'border-[#D4B062] ring-1 ring-[#D4B062]/60'
+                      : 'border-[#F1E7D2]/12 hover:border-[#D4B062]/50'
+                  }`}
+                >
+                  <div className="aspect-[9/16] w-full overflow-hidden">
+                    <img
+                      src={shot.thumb}
+                      alt={shot.label}
+                      loading="lazy"
+                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-200"
+                    />
+                  </div>
+                  <div className="px-2 py-1.5 text-[11px] font-arabic-body text-[#F1E7D2]/90 truncate">
+                    {shot.label}
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        </section>
+      </main>
     </div>
   );
 }
