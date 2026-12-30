@@ -1,0 +1,1312 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 13,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 931 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split coherent scenes or layers into separate .html files under compositions/, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "info",
+        "message": "This HTML file has 12 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s01\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s01",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s01\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s02\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s02",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s02\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s03\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s03",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s03\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s04\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s04",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s04\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s05\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s05",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s05\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s06\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s06",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s06\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s07\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s07",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s07\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s08\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s08",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s08\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s09a\"> is a timeline element that contains nested <svg id=\"s09a-svg\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s09a",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s09a\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s09b\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s09b",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s09b\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s10\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s10",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s10\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s11\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s11",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-camel-poem-film-v3/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s11\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 12,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 23.139,
+        "selector": "#s11 > svg:nth-of-type(1) > circle:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -240,
+          "top": -240,
+          "right": 240,
+          "bottom": 240,
+          "width": 480,
+          "height": 480
+        },
+        "containerSelector": "#s11 > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 240,
+          "top": 240
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -240,
+          "y": -240,
+          "width": 480,
+          "height": 480
+        },
+        "firstSeen": 23.139,
+        "lastSeen": 24.467,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          23.139,
+          24.467
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 23.139,
+        "selector": "#s11 > svg:nth-of-type(1) > circle:nth-of-type(2)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 840,
+          "top": 1680,
+          "right": 1320,
+          "bottom": 2160,
+          "width": 480,
+          "height": 480
+        },
+        "containerSelector": "#s11 > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 240,
+          "bottom": 240
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 840,
+          "y": 1680,
+          "width": 480,
+          "height": 480
+        },
+        "firstSeen": 23.139,
+        "lastSeen": 24.467,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          23.139,
+          24.467
+        ]
+      },
+      {
+        "selector": "#c01-text",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 401.02,
+          "y": 1478.91,
+          "width": 277.96,
+          "height": 114
+        },
+        "time": 1.361,
+        "rect": {
+          "left": 401.02,
+          "top": 1478.91,
+          "right": 678.98,
+          "bottom": 1592.91,
+          "width": 277.96,
+          "height": 114
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "وَمَطْلُوبَةٍ",
+        "message": "<h1> \"وَمَطْلُوبَةٍ\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.361,
+        "lastSeen": 1.361,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.361
+        ]
+      },
+      {
+        "selector": "#c02-text",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 353.22,
+          "y": 1546.13,
+          "width": 373.55,
+          "height": 93
+        },
+        "time": 4.083,
+        "rect": {
+          "left": 353.22,
+          "top": 1546.13,
+          "right": 726.77,
+          "bottom": 1639.13,
+          "width": 373.55,
+          "height": 93
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "عِنْدَ ضِيقِ الفَتَى",
+        "message": "<h2> \"عِنْدَ ضِيقِ الفَتَى\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.083,
+        "lastSeen": 4.083,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.083
+        ]
+      },
+      {
+        "selector": "#c03-text",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 417.56,
+          "y": 1516.09,
+          "width": 244.88,
+          "height": 102
+        },
+        "time": 6.806,
+        "rect": {
+          "left": 417.56,
+          "top": 1516.09,
+          "right": 662.44,
+          "bottom": 1618.09,
+          "width": 244.88,
+          "height": 102
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "يُنَادِي بِهَا",
+        "message": "<h2> \"يُنَادِي بِهَا\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.806,
+        "lastSeen": 6.806,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.806
+        ]
+      },
+      {
+        "selector": "#c04-text",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 331.48,
+          "y": 1531.13,
+          "width": 417.02,
+          "height": 93
+        },
+        "time": 9.528,
+        "rect": {
+          "left": 331.48,
+          "top": 1531.13,
+          "right": 748.5,
+          "bottom": 1624.13,
+          "width": 417.02,
+          "height": 93
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "مَنْ أَضَاعَ السَّبِيلْ",
+        "message": "<h2> \"مَنْ أَضَاعَ السَّبِيلْ\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.528,
+        "lastSeen": 9.528,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.528
+        ]
+      },
+      {
+        "selector": "#c05-text",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 405.55,
+          "y": 1559.61,
+          "width": 268.89,
+          "height": 98
+        },
+        "time": 12.25,
+        "rect": {
+          "left": 405.55,
+          "top": 1559.61,
+          "right": 674.44,
+          "bottom": 1657.61,
+          "width": 268.89,
+          "height": 98
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "وَفِي جَوْفِهَا",
+        "message": "<h2> \"وَفِي جَوْفِهَا\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.25,
+        "lastSeen": 12.25,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.25
+        ]
+      },
+      {
+        "selector": "#c06-text",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 378.72,
+          "y": 1531.13,
+          "width": 322.55,
+          "height": 93
+        },
+        "time": 14.972,
+        "rect": {
+          "left": 378.72,
+          "top": 1531.13,
+          "right": 701.27,
+          "bottom": 1624.13,
+          "width": 322.55,
+          "height": 93
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "قَدْ ثَوَى هَادِئاً",
+        "message": "<h2> \"قَدْ ثَوَى هَادِئاً\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.972,
+        "lastSeen": 14.972,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.972
+        ]
+      },
+      {
+        "selector": "#f-l4",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 280.28,
+          "y": 1121.22,
+          "width": 519.44,
+          "height": 76
+        },
+        "time": 23.139,
+        "rect": {
+          "left": 280.28,
+          "top": 1121.22,
+          "right": 799.72,
+          "bottom": 1197.22,
+          "width": 519.44,
+          "height": 76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "أَبُو الحَظِّ يَنْتَظِرُ المُسْتَحِيلْ",
+        "message": "<p> \"أَبُو الحَظِّ يَنْتَظِرُ المُسْتَحِيلْ\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 23.139,
+        "lastSeen": 24.467,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          23.139,
+          24.467
+        ]
+      },
+      {
+        "selector": "#f-attr",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 394.63,
+          "y": 1287.94,
+          "width": 290.73,
+          "height": 39
+        },
+        "time": 23.139,
+        "rect": {
+          "left": 394.63,
+          "top": 1287.94,
+          "right": 685.36,
+          "bottom": 1326.94,
+          "width": 290.73,
+          "height": 39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "خط عام الإبل · وزارة الثقافة",
+        "message": "<div> \"خط عام الإبل · وزارة الثقافة\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 23.139,
+        "lastSeen": 24.467,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          23.139,
+          24.467
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 1.361,
+        "selector": "#c01-text",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 401.02,
+          "top": 1454.12,
+          "right": 678.98,
+          "bottom": 1584.91,
+          "width": 277.96,
+          "height": 130.79
+        },
+        "containerSelector": "#s01 > div:nth-of-type(2) > div:nth-of-type(1)",
+        "text": "وَمَطْلُوبَةٍ",
+        "fixHint": "Text is 278px x 131px inside 920px x 158px and overflows by up to 3px; increase the container height to at least ~161px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 80,
+          "top": 1457.28,
+          "right": 1000,
+          "bottom": 1615,
+          "width": 920,
+          "height": 157.72
+        },
+        "overflow": {
+          "top": 3.16
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 401.02,
+          "y": 1454.12,
+          "width": 277.96,
+          "height": 130.79
+        },
+        "firstSeen": 1.361,
+        "lastSeen": 1.361,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.361
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 1.361,
+        "selector": "#s01-portal",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -84.78,
+          "top": 195.22,
+          "right": 1164.78,
+          "bottom": 1444.78,
+          "width": 1249.55,
+          "height": 1249.55
+        },
+        "containerSelector": "#s01 > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 84.78,
+          "right": 84.78
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -84.78,
+          "y": 195.22,
+          "width": 1249.55,
+          "height": 1249.55
+        },
+        "firstSeen": 1.361,
+        "lastSeen": 1.361,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.361
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 6.806,
+        "selector": "#s03 > svg:nth-of-type(1) > g:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -232.9,
+          "top": 57.1,
+          "right": 1312.9,
+          "bottom": 1602.9,
+          "width": 1545.8,
+          "height": 1545.8
+        },
+        "containerSelector": "#s03 > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 232.9,
+          "right": 232.9
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -232.9,
+          "y": 57.1,
+          "width": 1545.8,
+          "height": 1545.8
+        },
+        "firstSeen": 6.806,
+        "lastSeen": 6.806,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.806
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 12.25,
+        "selector": "#portal-tunnel",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1186.4,
+          "top": -846.4,
+          "right": 2266.4,
+          "bottom": 2606.4,
+          "width": 3452.8,
+          "height": 3452.8
+        },
+        "containerSelector": "#s05 > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 1186.4,
+          "right": 1186.4,
+          "top": 846.4,
+          "bottom": 686.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -1186.4,
+          "y": -846.4,
+          "width": 3452.8,
+          "height": 3452.8
+        },
+        "firstSeen": 12.25,
+        "lastSeen": 12.25,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.25
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 12.25,
+        "selector": "#wave-1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -186.8,
+          "top": 1000,
+          "right": 1413.2,
+          "bottom": 1920,
+          "width": 1600,
+          "height": 920
+        },
+        "containerSelector": "#s06 > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 186.8,
+          "right": 333.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -186.8,
+          "y": 1000,
+          "width": 1600,
+          "height": 920
+        },
+        "firstSeen": 12.25,
+        "lastSeen": 14.972,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12.25,
+          14.972
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 12.25,
+        "selector": "#wave-2",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -234.9,
+          "top": 1105,
+          "right": 1245.1,
+          "bottom": 1920,
+          "width": 1480,
+          "height": 815
+        },
+        "containerSelector": "#s06 > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 234.9,
+          "right": 165.1
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -234.9,
+          "y": 1105,
+          "width": 1480,
+          "height": 815
+        },
+        "firstSeen": 12.25,
+        "lastSeen": 14.972,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12.25,
+          14.972
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 12.25,
+        "selector": "#wave-3",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -209.5,
+          "top": 1217.27,
+          "right": 1270.5,
+          "bottom": 1920,
+          "width": 1480,
+          "height": 702.73
+        },
+        "containerSelector": "#s06 > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 209.5,
+          "right": 190.5
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -209.5,
+          "y": 1217.27,
+          "width": 1480,
+          "height": 702.73
+        },
+        "firstSeen": 12.25,
+        "lastSeen": 14.972,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12.25,
+          14.972
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 14.972,
+        "selector": "#c06-text",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 378.72,
+          "top": 1531.13,
+          "right": 701.27,
+          "bottom": 1624.13,
+          "width": 322.55,
+          "height": 93
+        },
+        "containerSelector": "#s07",
+        "text": "قَدْ ثَوَى هَادِئاً",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 12.05,
+          "end": 15.100000000000001
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 378.72,
+          "y": 1531.13,
+          "width": 322.55,
+          "height": 93
+        },
+        "firstSeen": 14.972,
+        "lastSeen": 14.972,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.972
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 17.694,
+        "selector": "#forge-glow",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 220,
+          "top": 638,
+          "right": 1140,
+          "bottom": 1558,
+          "width": 920,
+          "height": 920
+        },
+        "containerSelector": "#s09a-svg",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 60
+        },
+        "dataAttributes": {
+          "data-hf-svg-reference-aliases": "[{\"name\":\"fill\",\"localName\":\"fill\",\"namespaceURI\":null,\"before\":\"url(#forgeGlowGrad)\",\"after\":\"url(#forgeGlowGrad)\"}]"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 220,
+          "y": 638,
+          "width": 920,
+          "height": 920
+        },
+        "firstSeen": 17.694,
+        "lastSeen": 17.694,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.694
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 20.417,
+        "selector": "#s10 > svg:nth-of-type(1) > g:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1135.71,
+          "top": -555.71,
+          "right": 2215.71,
+          "bottom": 2795.71,
+          "width": 3351.43,
+          "height": 3351.43
+        },
+        "containerSelector": "#s10 > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 1135.71,
+          "right": 1135.71,
+          "top": 555.71,
+          "bottom": 875.71
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -1135.71,
+          "y": -555.71,
+          "width": 3351.43,
+          "height": 3351.43
+        },
+        "firstSeen": 20.417,
+        "lastSeen": 20.417,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.417
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 20.417,
+        "selector": "#s10 > svg:nth-of-type(1) > polygon:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -80,
+          "top": 960,
+          "right": 1160,
+          "bottom": 1960,
+          "width": 1240,
+          "height": 1000
+        },
+        "containerSelector": "#s10 > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 80,
+          "right": 80,
+          "bottom": 40
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -80,
+          "y": 960,
+          "width": 1240,
+          "height": 1000
+        },
+        "firstSeen": 20.417,
+        "lastSeen": 20.417,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.417
+        ]
+      },
+      {
+        "code": "canvas_content_at_edge",
+        "severity": "info",
+        "time": 20.417,
+        "selector": "#fx-canvas",
+        "message": "Canvas content touches the frame edge (right).",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "containerSelector": "#root",
+        "fixHint": "Keep drawn text inside the visible part of the canvas, or mark intentional full-bleed art with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 20.417,
+        "lastSeen": 20.417,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.417
+        ]
+      }
+    ],
+    "duration": 24.5,
+    "samples": [
+      1.361,
+      4.083,
+      6.806,
+      9.528,
+      12.25,
+      14.972,
+      17.694,
+      20.417,
+      23.139,
+      24.467
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 22,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.361,
+      6.806,
+      12.25,
+      17.694,
+      23.139
+    ],
+    "checked": 7,
+    "passed": 7
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 25 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"خط عام الإبل · وزارة الثقافة\" (5 words) is on screen 1.96 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "خط عام الإبل · وزارة الثقافة",
+        "selector": "#f-attr",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 394.63,
+          "y": 1289.82,
+          "width": 290.73,
+          "height": 39
+        },
+        "time": 22.539,
+        "words": 5,
+        "seconds": 1.965,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 22.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.5,
+            "opacity": 0.26,
+            "heightPx": 39
+          },
+          {
+            "time": 22.625,
+            "opacity": 0.84,
+            "heightPx": 39
+          },
+          {
+            "time": 22.75,
+            "opacity": 0.99,
+            "heightPx": 39
+          },
+          {
+            "time": 22.875,
+            "opacity": 1,
+            "heightPx": 39
+          },
+          {
+            "time": 23,
+            "opacity": 1,
+            "heightPx": 39
+          },
+          {
+            "time": 24,
+            "opacity": 1,
+            "heightPx": 39
+          },
+          {
+            "time": 24.125,
+            "opacity": 1,
+            "heightPx": 39
+          },
+          {
+            "time": 24.25,
+            "opacity": 1,
+            "heightPx": 39
+          },
+          {
+            "time": 24.375,
+            "opacity": 1,
+            "heightPx": 39
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 196
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

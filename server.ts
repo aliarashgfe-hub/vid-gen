@@ -11,6 +11,7 @@ import {
   APP_ROOT,
   PROJECTS_DIR,
   PUBLIC_DIR,
+  RENDERS_DIR,
   execFileAsync,
   isGeminiConfigured,
   resolveInside,
@@ -22,6 +23,7 @@ import {
   listHfDemoJobs,
   startHyperFramesDemoJob,
 } from './server/motionEngine/hyperframesRenderer.ts';
+import { renderRemotionPoemFilm } from './server/remotion/remotionRenderer.ts';
 import { getRenderJob, listRenderJobs, retryRenderJob, startRenderJob } from './server/renderEngine.ts';
 import { createSampleProject } from './server/sampleProject.ts';
 import { listInstalledSkills, readSkillDetail } from './server/skillsRegistry.ts';
@@ -468,6 +470,70 @@ async function createApp() {
         error: err instanceof Error ? err.message : 'Failed to start HyperFrames WebGL render',
       });
     }
+  });
+
+  // ── Native Remotion 4 Render Pipeline API ──
+  const remotionJobsFile = path.join(RENDERS_DIR, 'hf-motion-jobs.json');
+  const activeRemotionJobs = new Set<string>();
+
+  function upsertMotionJobRecord(job: import('./src/shared/types.ts').RenderJob) {
+    fs.mkdirSync(RENDERS_DIR, { recursive: true });
+    let list: import('./src/shared/types.ts').RenderJob[] = [];
+    if (fs.existsSync(remotionJobsFile)) {
+      try {
+        list = JSON.parse(fs.readFileSync(remotionJobsFile, 'utf8')) as import('./src/shared/types.ts').RenderJob[];
+      } catch {
+        list = [];
+      }
+    }
+    const next = [job, ...list.filter((item) => item.id !== job.id)];
+    fs.writeFileSync(remotionJobsFile, JSON.stringify(next, null, 2), 'utf8');
+  }
+
+  app.post('/api/remotion/render', (_req: Request, res: Response) => {
+    const jobId = `remotion-obsidian-${Date.now().toString(36)}`;
+    if (activeRemotionJobs.size > 0) {
+      res.status(409).json({ error: 'A Remotion render is already in progress.' });
+      return;
+    }
+    activeRemotionJobs.add(jobId);
+
+    const queuedJob: import('./src/shared/types.ts').RenderJob = {
+      id: jobId,
+      projectId: 'remotion-obsidian',
+      projectTitle: 'أبو الحظّ · Remotion (Obsidian & Gold)',
+      status: 'rendering_scenes',
+      progress: 12,
+      currentStep: 'Bundling React TSX composition via @remotion/bundler...',
+      format: '9:16',
+      fps: 30,
+      quality: 'master',
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString(),
+      durationSec: 19.6,
+      logs: [`[${new Date().toISOString().slice(11, 19)}] Queued native Remotion 4 render: ${jobId}`],
+      engine: 'remotion',
+    };
+    upsertMotionJobRecord(queuedJob);
+    res.status(202).json({ job: queuedJob });
+
+    void renderRemotionPoemFilm(jobId)
+      .then((completed) => {
+        upsertMotionJobRecord(completed);
+      })
+      .catch((err) => {
+        upsertMotionJobRecord({
+          ...queuedJob,
+          status: 'failed',
+          progress: 0,
+          currentStep: 'Remotion render failed',
+          error: err instanceof Error ? err.message : 'Unknown Remotion error',
+          updatedAt: new Date().toISOString(),
+        });
+      })
+      .finally(() => {
+        activeRemotionJobs.delete(jobId);
+      });
   });
 
   // Mount Vite middleware in dev, static dist in prod

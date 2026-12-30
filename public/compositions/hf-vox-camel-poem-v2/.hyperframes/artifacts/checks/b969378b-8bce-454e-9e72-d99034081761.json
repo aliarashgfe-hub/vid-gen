@@ -1,0 +1,1614 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 14,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "caption_text_overflow_risk",
+        "severity": "warning",
+        "message": "Caption selector \".caption-text\" has white-space: nowrap but no max-width. Long phrases will clip off-screen.",
+        "selector": ".caption-text",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add max-width: 1600px (landscape) or max-width: 900px (portrait). Keep overflow visible so scaled emphasis words are not clipped."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 853 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split coherent scenes or layers into separate .html files under compositions/, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "info",
+        "message": "This HTML file has 12 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b01\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b01",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b01\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b02\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b02",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b02\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b03\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b03",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b03\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b04\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b04",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b04\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b05\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b05",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b05\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b06\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b06",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b06\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b07\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b07",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b07\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b08\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b08",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b08\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b09\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b09",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b09\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b10\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b10",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b10\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b11\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b11",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b11\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b12\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b12",
+        "dataAttributes": {},
+        "sourceFile": "/app/applet/public/compositions/hf-vox-camel-poem-v2/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b12\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 29,
+    "infoCount": 4,
+    "findings": [
+      {
+        "selector": "#b01 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 847.86,
+          "y": 64,
+          "width": 84.14,
+          "height": 34
+        },
+        "time": 1.022,
+        "rect": {
+          "left": 847.86,
+          "top": 64,
+          "right": 932,
+          "bottom": 98,
+          "width": 84.14,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "01 / 12",
+        "message": "<span> \"01 / 12\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.022,
+        "lastSeen": 1.022,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.022
+        ]
+      },
+      {
+        "selector": "#b01 > div:nth-of-type(1) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 128,
+          "y": 64,
+          "width": 118.98,
+          "height": 34
+        },
+        "time": 1.022,
+        "rect": {
+          "left": 128,
+          "top": 64,
+          "right": 246.98,
+          "bottom": 98,
+          "width": 118.98,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "قصيدة مرئية",
+        "message": "<span> \"قصيدة مرئية\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.022,
+        "lastSeen": 1.022,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.022
+        ]
+      },
+      {
+        "selector": "h1.caption-text",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 403.89,
+          "y": 1606.84,
+          "width": 260.22,
+          "height": 107
+        },
+        "time": 1.022,
+        "rect": {
+          "left": 403.89,
+          "top": 1606.84,
+          "right": 664.11,
+          "bottom": 1713.84,
+          "width": 260.22,
+          "height": 107
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "وَمَطْلُوبَةٍ",
+        "message": "<h1> \"وَمَطْلُوبَةٍ\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.022,
+        "lastSeen": 1.022,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.022
+        ]
+      },
+      {
+        "selector": "#b02 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 845.3,
+          "y": 64,
+          "width": 86.7,
+          "height": 34
+        },
+        "time": 3.067,
+        "rect": {
+          "left": 845.3,
+          "top": 64,
+          "right": 932,
+          "bottom": 98,
+          "width": 86.7,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "02 / 12",
+        "message": "<span> \"02 / 12\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.067,
+        "lastSeen": 3.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.067
+        ]
+      },
+      {
+        "selector": "#b02 > div:nth-of-type(1) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 128,
+          "y": 64,
+          "width": 138.86,
+          "height": 34
+        },
+        "time": 3.067,
+        "rect": {
+          "left": 128,
+          "top": 64,
+          "right": 266.86,
+          "bottom": 98,
+          "width": 138.86,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ضغط المساحة",
+        "message": "<span> \"ضغط المساحة\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.067,
+        "lastSeen": 3.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.067
+        ]
+      },
+      {
+        "selector": "#b02 > div:nth-of-type(2) > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 351.63,
+          "y": 1624.33,
+          "width": 364.75,
+          "height": 90
+        },
+        "time": 3.067,
+        "rect": {
+          "left": 351.63,
+          "top": 1624.33,
+          "right": 716.38,
+          "bottom": 1714.33,
+          "width": 364.75,
+          "height": 90
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "عِنْدَ ضِيقِ الفَتَى",
+        "message": "<h2> \"عِنْدَ ضِيقِ الفَتَى\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.067,
+        "lastSeen": 3.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.067
+        ]
+      },
+      {
+        "selector": "#b03 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 845.67,
+          "y": 64,
+          "width": 86.33,
+          "height": 34
+        },
+        "time": 5.111,
+        "rect": {
+          "left": 845.67,
+          "top": 64,
+          "right": 932,
+          "bottom": 98,
+          "width": 86.33,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "03 / 12",
+        "message": "<span> \"03 / 12\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.111,
+        "lastSeen": 5.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.111
+        ]
+      },
+      {
+        "selector": "#b03 > div:nth-of-type(1) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 128,
+          "y": 64,
+          "width": 109.48,
+          "height": 34
+        },
+        "time": 5.111,
+        "rect": {
+          "left": 128,
+          "top": 64,
+          "right": 237.48,
+          "bottom": 98,
+          "width": 109.48,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "موجة النداء",
+        "message": "<span> \"موجة النداء\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.111,
+        "lastSeen": 5.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.111
+        ]
+      },
+      {
+        "selector": "#b03 > div:nth-of-type(2) > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 424.38,
+          "y": 1624.33,
+          "width": 219.26,
+          "height": 90
+        },
+        "time": 5.111,
+        "rect": {
+          "left": 424.38,
+          "top": 1624.33,
+          "right": 643.64,
+          "bottom": 1714.33,
+          "width": 219.26,
+          "height": 90
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "يُنَادِي بِهَا",
+        "message": "<h2> \"يُنَادِي بِهَا\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.111,
+        "lastSeen": 5.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.111
+        ]
+      },
+      {
+        "selector": "#b04 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 844.16,
+          "y": 64,
+          "width": 87.84,
+          "height": 34
+        },
+        "time": 7.156,
+        "rect": {
+          "left": 844.16,
+          "top": 64,
+          "right": 932,
+          "bottom": 98,
+          "width": 87.84,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "04 / 12",
+        "message": "<span> \"04 / 12\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.156,
+        "lastSeen": 7.156,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.156
+        ]
+      },
+      {
+        "selector": "#b04 > div:nth-of-type(1) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 128,
+          "y": 64,
+          "width": 136.34,
+          "height": 34
+        },
+        "time": 7.156,
+        "rect": {
+          "left": 128,
+          "top": 64,
+          "right": 264.34,
+          "bottom": 98,
+          "width": 136.34,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "خريطة المسار",
+        "message": "<span> \"خريطة المسار\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.156,
+        "lastSeen": 7.156,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.156
+        ]
+      },
+      {
+        "selector": "#b04 > div:nth-of-type(2) > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 330.06,
+          "y": 1624.33,
+          "width": 407.89,
+          "height": 90
+        },
+        "time": 7.156,
+        "rect": {
+          "left": 330.06,
+          "top": 1624.33,
+          "right": 737.95,
+          "bottom": 1714.33,
+          "width": 407.89,
+          "height": 90
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "مَنْ أَضَاعَ السَّبِيلْ",
+        "message": "<h2> \"مَنْ أَضَاعَ السَّبِيلْ\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.156,
+        "lastSeen": 7.156,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.156
+        ]
+      },
+      {
+        "selector": "#b05 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 846.11,
+          "y": 64,
+          "width": 85.89,
+          "height": 34
+        },
+        "time": 9.2,
+        "rect": {
+          "left": 846.11,
+          "top": 64,
+          "right": 932,
+          "bottom": 98,
+          "width": 85.89,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "05 / 12",
+        "message": "<span> \"05 / 12\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.2,
+        "lastSeen": 9.2,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.2
+        ]
+      },
+      {
+        "selector": "#b05 > div:nth-of-type(1) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 128,
+          "y": 64,
+          "width": 119.23,
+          "height": 34
+        },
+        "time": 9.2,
+        "rect": {
+          "left": 128,
+          "top": 64,
+          "right": 247.23,
+          "bottom": 98,
+          "width": 119.23,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "مقطع داخلي",
+        "message": "<span> \"مقطع داخلي\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.2,
+        "lastSeen": 9.2,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.2
+        ]
+      },
+      {
+        "selector": "div.vox-caption-box.yellow > h2:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 406.42,
+          "y": 1624.33,
+          "width": 255.16,
+          "height": 90
+        },
+        "time": 9.2,
+        "rect": {
+          "left": 406.42,
+          "top": 1624.33,
+          "right": 661.58,
+          "bottom": 1714.33,
+          "width": 255.16,
+          "height": 90
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "وَفِي جَوْفِهَا",
+        "message": "<h2> \"وَفِي جَوْفِهَا\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.2,
+        "lastSeen": 9.2,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.2
+        ]
+      },
+      {
+        "selector": "#b06 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 843.03,
+          "y": 64,
+          "width": 88.97,
+          "height": 34
+        },
+        "time": 11.244,
+        "rect": {
+          "left": 843.03,
+          "top": 64,
+          "right": 932,
+          "bottom": 98,
+          "width": 88.97,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "06 / 12",
+        "message": "<span> \"06 / 12\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.244,
+        "lastSeen": 11.244,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.244
+        ]
+      },
+      {
+        "selector": "#b06 > div:nth-of-type(1) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 128,
+          "y": 64,
+          "width": 71.69,
+          "height": 34
+        },
+        "time": 11.244,
+        "rect": {
+          "left": 128,
+          "top": 64,
+          "right": 199.69,
+          "bottom": 98,
+          "width": 71.69,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "السكون",
+        "message": "<span> \"السكون\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.244,
+        "lastSeen": 11.244,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.244
+        ]
+      },
+      {
+        "selector": "#b06 > div:nth-of-type(2) > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 373.83,
+          "y": 1624.33,
+          "width": 320.36,
+          "height": 90
+        },
+        "time": 11.244,
+        "rect": {
+          "left": 373.83,
+          "top": 1624.33,
+          "right": 694.19,
+          "bottom": 1714.33,
+          "width": 320.36,
+          "height": 90
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "قَدْ ثَوَى هَادِئاً",
+        "message": "<h2> \"قَدْ ثَوَى هَادِئاً\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.244,
+        "lastSeen": 11.244,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.244
+        ]
+      },
+      {
+        "selector": "#b07 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 846.67,
+          "y": 64,
+          "width": 85.33,
+          "height": 34
+        },
+        "time": 13.289,
+        "rect": {
+          "left": 846.67,
+          "top": 64,
+          "right": 932,
+          "bottom": 98,
+          "width": 85.33,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "07 / 12",
+        "message": "<span> \"07 / 12\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.289,
+        "lastSeen": 13.289,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.289
+        ]
+      },
+      {
+        "selector": "#b07 > div:nth-of-type(1) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 128,
+          "y": 64,
+          "width": 136.11,
+          "height": 34
+        },
+        "time": 13.289,
+        "rect": {
+          "left": 128,
+          "top": 64,
+          "right": 264.11,
+          "bottom": 98,
+          "width": 136.11,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "معادلة الصعود",
+        "message": "<span> \"معادلة الصعود\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.289,
+        "lastSeen": 13.289,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.289
+        ]
+      },
+      {
+        "selector": "#b07 > div:nth-of-type(2) > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 435.58,
+          "y": 1624.33,
+          "width": 196.84,
+          "height": 90
+        },
+        "time": 13.289,
+        "rect": {
+          "left": 435.58,
+          "top": 1624.33,
+          "right": 632.42,
+          "bottom": 1714.33,
+          "width": 196.84,
+          "height": 90
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "أَبُو الحَظِّ",
+        "message": "<h2> \"أَبُو الحَظِّ\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.289,
+        "lastSeen": 13.289,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.289
+        ]
+      },
+      {
+        "selector": "#b09 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 843.03,
+          "y": 64,
+          "width": 88.97,
+          "height": 34
+        },
+        "time": 15.333,
+        "rect": {
+          "left": 843.03,
+          "top": 64,
+          "right": 932,
+          "bottom": 98,
+          "width": 88.97,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "09 / 12",
+        "message": "<span> \"09 / 12\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.333,
+        "lastSeen": 15.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.333
+        ]
+      },
+      {
+        "selector": "#b09 > div:nth-of-type(1) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 128,
+          "y": 64,
+          "width": 115.39,
+          "height": 34
+        },
+        "time": 15.333,
+        "rect": {
+          "left": 128,
+          "top": 64,
+          "right": 243.39,
+          "bottom": 98,
+          "width": 115.39,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "نقطة الصقل",
+        "message": "<span> \"نقطة الصقل\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.333,
+        "lastSeen": 15.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.333
+        ]
+      },
+      {
+        "selector": "#b12 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 850.66,
+          "y": 64,
+          "width": 81.34,
+          "height": 34
+        },
+        "time": 17.378,
+        "rect": {
+          "left": 850.66,
+          "top": 64,
+          "right": 932,
+          "bottom": 98,
+          "width": 81.34,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "12 / 12",
+        "message": "<span> \"12 / 12\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.378,
+        "lastSeen": 18.367,
+        "occurrences": 2,
+        "heldMs": 989.0000000000008,
+        "times": [
+          17.378,
+          18.367
+        ]
+      },
+      {
+        "selector": "#b12 > div:nth-of-type(1) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 128,
+          "y": 64,
+          "width": 74.44,
+          "height": 34
+        },
+        "time": 17.378,
+        "rect": {
+          "left": 128,
+          "top": 64,
+          "right": 202.44,
+          "bottom": 98,
+          "width": 74.44,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "أبو الحظّ",
+        "message": "<span> \"أبو الحظّ\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.378,
+        "lastSeen": 18.367,
+        "occurrences": 2,
+        "heldMs": 989.0000000000008,
+        "times": [
+          17.378,
+          18.367
+        ]
+      },
+      {
+        "selector": "div.finale-card > p:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 273.33,
+          "y": 784.78,
+          "width": 533.33,
+          "height": 76
+        },
+        "time": 17.378,
+        "rect": {
+          "left": 273.33,
+          "top": 784.78,
+          "right": 806.66,
+          "bottom": 860.78,
+          "width": 533.33,
+          "height": 76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "يُنَادِي بِهَا مَنْ أَضَاعَ السَّبِيلْ",
+        "message": "<p> \"يُنَادِي بِهَا مَنْ أَضَاعَ السَّبِيلْ\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.378,
+        "lastSeen": 18.367,
+        "occurrences": 2,
+        "heldMs": 989.0000000000008,
+        "times": [
+          17.378,
+          18.367
+        ]
+      },
+      {
+        "selector": "div.finale-card > p:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 298.03,
+          "y": 977.5,
+          "width": 483.92,
+          "height": 76
+        },
+        "time": 17.378,
+        "rect": {
+          "left": 298.03,
+          "top": 977.5,
+          "right": 781.95,
+          "bottom": 1053.5,
+          "width": 483.92,
+          "height": 76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "وَفِي جَوْفِهَا قَدْ ثَوَى هَادِئاً",
+        "message": "<p> \"وَفِي جَوْفِهَا قَدْ ثَوَى هَادِئاً\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.378,
+        "lastSeen": 18.367,
+        "occurrences": 2,
+        "heldMs": 989.0000000000008,
+        "times": [
+          17.378,
+          18.367
+        ]
+      },
+      {
+        "selector": "div.finale-card > p:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 280.28,
+          "y": 1074.22,
+          "width": 519.44,
+          "height": 76
+        },
+        "time": 17.378,
+        "rect": {
+          "left": 280.28,
+          "top": 1074.22,
+          "right": 799.72,
+          "bottom": 1150.22,
+          "width": 519.44,
+          "height": 76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "أَبُو الحَظِّ يَنْتَظِرُ المُسْتَحِيلْ",
+        "message": "<p> \"أَبُو الحَظِّ يَنْتَظِرُ المُسْتَحِيلْ\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.378,
+        "lastSeen": 18.367,
+        "occurrences": 2,
+        "heldMs": 989.0000000000008,
+        "times": [
+          17.378,
+          18.367
+        ]
+      },
+      {
+        "selector": "div.poem-attr",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 404.78,
+          "y": 1218.94,
+          "width": 270.42,
+          "height": 37
+        },
+        "time": 17.378,
+        "rect": {
+          "left": 404.78,
+          "top": 1218.94,
+          "right": 675.2,
+          "bottom": 1255.94,
+          "width": 270.42,
+          "height": 37
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "خط عام الإبل · وزارة الثقافة",
+        "message": "<div> \"خط عام الإبل · وزارة الثقافة\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.378,
+        "lastSeen": 18.367,
+        "occurrences": 2,
+        "heldMs": 989.0000000000008,
+        "times": [
+          17.378,
+          18.367
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 1.022,
+        "selector": "#b01-stripe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -124.11,
+          "top": 712.16,
+          "right": 1204.11,
+          "bottom": 967.84,
+          "width": 1328.22,
+          "height": 255.68
+        },
+        "containerSelector": "#b01 > svg:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 124.11,
+          "right": 124.11
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -124.11,
+          "y": 712.16,
+          "width": 1328.22,
+          "height": 255.68
+        },
+        "firstSeen": 1.022,
+        "lastSeen": 1.022,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.022
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 9.2,
+        "selector": "#b05 > svg:nth-of-type(2) > g:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -47.3,
+          "top": 272.7,
+          "right": 1127.3,
+          "bottom": 1447.3,
+          "width": 1174.6,
+          "height": 1174.6
+        },
+        "containerSelector": "#b05 > svg:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 47.3,
+          "right": 47.3
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -47.3,
+          "y": 272.7,
+          "width": 1174.6,
+          "height": 1174.6
+        },
+        "firstSeen": 9.2,
+        "lastSeen": 9.2,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.2
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 11.244,
+        "selector": "#b06-w1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -233.8,
+          "top": 1012.5,
+          "right": 1406.2,
+          "bottom": 1920,
+          "width": 1640,
+          "height": 907.5
+        },
+        "containerSelector": "#b06 > svg:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 233.8,
+          "right": 326.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -233.8,
+          "y": 1012.5,
+          "width": 1640,
+          "height": 907.5
+        },
+        "firstSeen": 11.244,
+        "lastSeen": 11.244,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.244
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 11.244,
+        "selector": "#b06-w2",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -211.2,
+          "top": 1127.5,
+          "right": 1228.8,
+          "bottom": 1920,
+          "width": 1440,
+          "height": 792.5
+        },
+        "containerSelector": "#b06 > svg:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 211.2,
+          "right": 148.8
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -211.2,
+          "y": 1127.5,
+          "width": 1440,
+          "height": 792.5
+        },
+        "firstSeen": 11.244,
+        "lastSeen": 11.244,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.244
+        ]
+      }
+    ],
+    "duration": 18.4,
+    "samples": [
+      1.022,
+      3.067,
+      5.111,
+      7.156,
+      9.2,
+      11.244,
+      13.289,
+      15.333,
+      17.378,
+      18.367
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 33,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.022,
+      5.111,
+      9.2,
+      13.289,
+      17.378
+    ],
+    "checked": 19,
+    "passed": 19
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 18 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's closing card (7 lines) is on screen 1.10 s (±0.01 s), under the 2.00 s its longest line \"يُنَادِي بِهَا مَنْ أَضَاعَ السَّبِيلْ\" needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "يُنَادِي بِهَا مَنْ أَضَاعَ السَّبِيلْ",
+        "selector": "div.finale-card > p:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 273.33,
+          "y": 784.78,
+          "width": 533.3300000000002,
+          "height": 76
+        },
+        "time": 17.304,
+        "words": 5,
+        "seconds": 1.1,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 17.032,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.157,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.281,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.405,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 17.53,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 17.654,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 17.778,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 17.903,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 18.027,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 18.151,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 18.276,
+            "opacity": 1,
+            "heightPx": 76
+          }
+        ],
+        "elements": [
+          {
+            "selector": "#b12 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "12 / 12",
+            "words": 2,
+            "time": 17.304,
+            "seconds": 1.1
+          },
+          {
+            "selector": "#b12 > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "أبو الحظّ",
+            "words": 2,
+            "time": 17.304,
+            "seconds": 1.1
+          },
+          {
+            "selector": "div.finale-card > p:nth-of-type(1)",
+            "text": "وَمَطْلُوبَةٍ عِنْدَ ضِيقِ الفَتَى",
+            "words": 4,
+            "time": 17.304,
+            "seconds": 1.1
+          },
+          {
+            "selector": "div.finale-card > p:nth-of-type(2)",
+            "text": "يُنَادِي بِهَا مَنْ أَضَاعَ السَّبِيلْ",
+            "words": 5,
+            "time": 17.304,
+            "seconds": 1.1
+          },
+          {
+            "selector": "div.finale-card > p:nth-of-type(3)",
+            "text": "وَفِي جَوْفِهَا قَدْ ثَوَى هَادِئاً",
+            "words": 5,
+            "time": 17.304,
+            "seconds": 1.1
+          },
+          {
+            "selector": "div.finale-card > p:nth-of-type(4)",
+            "text": "أَبُو الحَظِّ يَنْتَظِرُ المُسْتَحِيلْ",
+            "words": 4,
+            "time": 17.304,
+            "seconds": 1.1
+          },
+          {
+            "selector": "div.poem-attr",
+            "text": "خط عام الإبل · وزارة الثقافة",
+            "words": 5,
+            "time": 17.304,
+            "seconds": 1.1
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.12400000000000055,
+    "samples": 148
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

@@ -1,5 +1,400 @@
 [
   {
+    "id": "remotion-obsidian-v2",
+    "projectId": "remotion-obsidian",
+    "projectTitle": "أبو الحظّ · Remotion (Obsidian & Gold)",
+    "status": "completed",
+    "progress": 100,
+    "currentStep": "Rendered natively via Remotion 4 with obsidian architectural scenes & Arabic VO",
+    "format": "9:16",
+    "fps": 30,
+    "quality": "master",
+    "createdAt": "2026-12-30T00:03:46.455Z",
+    "updatedAt": "2026-12-30T00:03:46.455Z",
+    "durationSec": 19.61,
+    "outputUrl": "/renders/remotion-obsidian-v2/output.mp4",
+    "logs": [
+      "[23:59:24] Remotion master audio ready (19.6s, 48kHz stereo, D Nahawand + Arabic VO)",
+      "[23:59:30] Remotion webpack bundle built (remotion-webpack-bundle-ERRSLD)",
+      "[23:59:30] Browser executable: chrome-headless-shell",
+      "[23:59:30] Selected Remotion composition: AbuAlHathFilm (1080×1920 @ 30fps, 588 frames)",
+      "[00:00:57] Remotion render progress: 24%",
+      "[00:01:37] Remotion render progress: 49%",
+      "[00:02:24] Remotion render progress: 74%",
+      "[00:03:41] Remotion render progress: 100%",
+      "[00:03:42] Remotion renderMedia complete (10434 KB)"
+    ],
+    "qa": {
+      "checkedAt": "2026-12-30T00:03:46.455Z",
+      "overallStatus": "pass",
+      "metrics": {
+        "width": 1080,
+        "height": 1920,
+        "aspectRatio": "9:16",
+        "fps": 30,
+        "durationSec": 19.61,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "audioSampleRate": 48000,
+        "audioChannels": 2,
+        "fileSizeBytes": 10684211,
+        "bitrateKbps": 4360
+      },
+      "checks": [
+        {
+          "id": "remotion-engine",
+          "category": "video",
+          "label": "Native Remotion 4 Render Pipeline",
+          "status": "pass",
+          "detail": "Bundled React TSX composition via @remotion/bundler and rendered H.264/AAC MP4 via @remotion/renderer."
+        },
+        {
+          "id": "remotion-font",
+          "category": "arabic",
+          "label": "Year of the Camel Font · Static Typography",
+          "status": "pass",
+          "detail": "All 5 OpenType weights loaded via FontFace + delayRender(). Zero text animation across all 5 scenes."
+        },
+        {
+          "id": "remotion-audio",
+          "category": "audio",
+          "label": "Orchestral Cinema Score & Arabic Voiceover",
+          "status": "pass",
+          "detail": "D Nahawand pad, cathedral Oud, glass chimes, sub swells + 4 Gemini Charon voiceover clips (-15 LUFS)."
+        },
+        {
+          "id": "remotion-res",
+          "category": "video",
+          "label": "Full HD 9:16 Cinema Master (CRF 18)",
+          "status": "pass",
+          "detail": "1080×1920 (9:16) · 30 fps · 19.61s · 4360 kbps"
+        }
+      ],
+      "contactSheetUrl": "/renders/remotion-obsidian-v2/frames/contact-sheet.jpg",
+      "frameUrls": [
+        {
+          "label": "I · Archway Entry",
+          "timeSec": 0.9,
+          "url": "/renders/remotion-obsidian-v2/frames/kf-01.jpg"
+        },
+        {
+          "label": "I · Archway Dolly Deep",
+          "timeSec": 3.4,
+          "url": "/renders/remotion-obsidian-v2/frames/kf-02.jpg"
+        },
+        {
+          "label": "II · Brass Astrolabe",
+          "timeSec": 5.5,
+          "url": "/renders/remotion-obsidian-v2/frames/kf-03.jpg"
+        },
+        {
+          "label": "II · Astrolabe Alignment",
+          "timeSec": 7.8,
+          "url": "/renders/remotion-obsidian-v2/frames/kf-04.jpg"
+        },
+        {
+          "label": "III · Shamsa Skylight",
+          "timeSec": 9.8,
+          "url": "/renders/remotion-obsidian-v2/frames/kf-05.jpg"
+        },
+        {
+          "label": "III · Pool Ripples",
+          "timeSec": 12.1,
+          "url": "/renders/remotion-obsidian-v2/frames/kf-06.jpg"
+        },
+        {
+          "label": "IV · Eclipse Rise",
+          "timeSec": 14,
+          "url": "/renders/remotion-obsidian-v2/frames/kf-07.jpg"
+        },
+        {
+          "label": "IV · Diamond Ring Flare",
+          "timeSec": 15.8,
+          "url": "/renders/remotion-obsidian-v2/frames/kf-08.jpg"
+        },
+        {
+          "label": "V · Monograph Sheen",
+          "timeSec": 17.5,
+          "url": "/renders/remotion-obsidian-v2/frames/kf-09.jpg"
+        },
+        {
+          "label": "V · Final Title Lockup",
+          "timeSec": 18.8,
+          "url": "/renders/remotion-obsidian-v2/frames/kf-10.jpg"
+        }
+      ]
+    },
+    "engine": "remotion"
+  },
+  {
+    "id": "vox-camel-poem-v2",
+    "projectId": "camel-poem",
+    "projectTitle": "أبو الحظّ · VOX Editorial (خط عام الإبل)",
+    "status": "completed",
+    "progress": 100,
+    "currentStep": "Fast 18.4s VOX editorial cut rendered with static typography & 128 BPM audio",
+    "format": "9:16",
+    "fps": 30,
+    "quality": "standard",
+    "createdAt": "2026-12-29T23:46:10.797Z",
+    "updatedAt": "2026-12-29T23:46:10.797Z",
+    "durationSec": 18.4,
+    "outputUrl": "/renders/vox-camel-poem-v2/output.mp4",
+    "hyperframesIndexUrl": "/compositions/hf-vox-camel-poem-v2/index.html",
+    "logs": [
+      "[23:43:21] VOX composition built: 1080×1920 @ 30fps, 12 beats, font=\"The Year of the Camel\"",
+      "[23:43:23] VOX master audio ready: master_audio_vox.wav (18.4s, 128 BPM Oud/ticks/snaps + Arabic VO)",
+      "[23:43:38] hyperframes check completed (ok=true)",
+      "[23:46:07] HyperFrames render complete (3557 KB raw video)",
+      "[23:46:07] Muxed 128 BPM VOX score + Gemini Arabic voiceover -> output.mp4"
+    ],
+    "qa": {
+      "checkedAt": "2026-12-29T23:46:10.797Z",
+      "overallStatus": "pass",
+      "metrics": {
+        "width": 1080,
+        "height": 1920,
+        "aspectRatio": "9:16",
+        "fps": 30,
+        "durationSec": 18.4,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "audioSampleRate": 48000,
+        "audioChannels": 2,
+        "fileSizeBytes": 4094301,
+        "bitrateKbps": 1780
+      },
+      "checks": [
+        {
+          "id": "vox-static-text",
+          "category": "arabic",
+          "label": "Static Zero-Motion Arabic Typography (خط عام الإبل)",
+          "status": "pass",
+          "detail": "All Arabic captions and finale verses lock instantaneously at full opacity with zero text animation."
+        },
+        {
+          "id": "vox-audio",
+          "category": "audio",
+          "label": "128 BPM VOX Soundtrack & Arabic Voiceover",
+          "status": "pass",
+          "detail": "Tight Oud ostinato, clockwork ticks, transition cut snaps, anvil clang, and 4 Gemini Charon voiceover clips (-14.5 LUFS)."
+        },
+        {
+          "id": "vox-beats",
+          "category": "continuity",
+          "label": "12 Rapid-Fire Editorial Visual Beats",
+          "status": "pass",
+          "detail": "Newsprint grain, halftone screens, compression blueprint, audio scope, route map, cross-section, force diagram, rising bars, anvil, hourglass, summit."
+        },
+        {
+          "id": "vox-res",
+          "category": "video",
+          "label": "Full HD 9:16 Vertical Master",
+          "status": "pass",
+          "detail": "1080×1920 (9:16) · 30 fps · 18.4s · 1780 kbps"
+        }
+      ],
+      "contactSheetUrl": "/renders/vox-camel-poem-v2/frames/contact-sheet.jpg",
+      "frameUrls": [
+        {
+          "label": "01 · Halftone Target",
+          "timeSec": 1.05,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-01.jpg"
+        },
+        {
+          "label": "02 · Compression Blueprint",
+          "timeSec": 3.35,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-02.jpg"
+        },
+        {
+          "label": "03 · Audio Radar & Scope",
+          "timeSec": 5.55,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-03.jpg"
+        },
+        {
+          "label": "04 · Cartographic Map",
+          "timeSec": 7.95,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-04.jpg"
+        },
+        {
+          "label": "05 · Cross-Section Cut",
+          "timeSec": 9.75,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-05.jpg"
+        },
+        {
+          "label": "06 · Editorial Horizon",
+          "timeSec": 11.85,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-06.jpg"
+        },
+        {
+          "label": "07 · Force Plane Diagram",
+          "timeSec": 13.6,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-07.jpg"
+        },
+        {
+          "label": "08 · Rising Step Chart",
+          "timeSec": 14.78,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-08.jpg"
+        },
+        {
+          "label": "09 · Anvil Impact Flash",
+          "timeSec": 15.46,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-09.jpg"
+        },
+        {
+          "label": "10 · Schematic Hourglass",
+          "timeSec": 16.25,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-10.jpg"
+        },
+        {
+          "label": "11 · Topographic Summit",
+          "timeSec": 16.95,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-11.jpg"
+        },
+        {
+          "label": "12 · Editorial Finale",
+          "timeSec": 17.85,
+          "url": "/renders/vox-camel-poem-v2/frames/kf-12.jpg"
+        }
+      ]
+    },
+    "engine": "hyperframes_webgl"
+  },
+  {
+    "id": "camel-poem-film-v3",
+    "projectId": "camel-poem",
+    "projectTitle": "أبو الحظّ · قصيدة مرئية (خط عام الإبل)",
+    "status": "completed",
+    "progress": 100,
+    "currentStep": "Full HD Arabic poem film rendered with voiceover & Oud score",
+    "format": "9:16",
+    "fps": 30,
+    "quality": "standard",
+    "createdAt": "2026-12-29T23:30:00.120Z",
+    "updatedAt": "2026-12-29T23:30:00.120Z",
+    "durationSec": 24.5,
+    "outputUrl": "/renders/camel-poem-film-v3/output.mp4",
+    "hyperframesIndexUrl": "/compositions/hf-camel-poem-film-v3/index.html",
+    "logs": [
+      "[23:27:06] Composition built: 1080×1920 @ 30fps, 11 shots, font=\"The Year of the Camel\"",
+      "[23:27:06] Master audio ready: master_audio.wav (48kHz stereo, voiceover + Maqam Hijaz score)",
+      "[23:27:20] hyperframes check completed (ok=true)",
+      "[23:29:53] HyperFrames render complete (9945 KB raw video)",
+      "[23:29:54] Muxed Gemini Arabic voiceover + Oud/cello cinematic score -> output.mp4"
+    ],
+    "qa": {
+      "checkedAt": "2026-12-29T23:30:00.120Z",
+      "overallStatus": "pass",
+      "metrics": {
+        "width": 1080,
+        "height": 1920,
+        "aspectRatio": "9:16",
+        "fps": 30,
+        "durationSec": 24.5,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "audioSampleRate": 48000,
+        "audioChannels": 2,
+        "fileSizeBytes": 10793236,
+        "bitrateKbps": 3524
+      },
+      "checks": [
+        {
+          "id": "camel-font",
+          "category": "arabic",
+          "label": "Official Year of the Camel Font (خط عام الإبل)",
+          "status": "pass",
+          "detail": "All 5 weights (Light–ExtraBold OpenType) bundled locally and shaped via Chromium HarfBuzz."
+        },
+        {
+          "id": "camel-vo",
+          "category": "audio",
+          "label": "Arabic Poetry Voiceover & Maqam Hijaz Score",
+          "status": "pass",
+          "detail": "4 Gemini 3.8 Flash Lite TTS recitation clips (Charon, ar-SA) ducked cleanly over Oud/cello/Daf score (-15 LUFS)."
+        },
+        {
+          "id": "camel-shots",
+          "category": "continuity",
+          "label": "11-Shot Articulated Character Animation",
+          "status": "pass",
+          "detail": "Cloaked traveler rig, pillar brace, call waves, maze beacon, waves, boulder stride, stairs cycle, anvil sparks, hourglass, summit flag, poem lockup."
+        },
+        {
+          "id": "camel-res",
+          "category": "video",
+          "label": "Full HD 9:16 Vertical Master",
+          "status": "pass",
+          "detail": "1080×1920 (9:16) · 30 fps · 3524 kbps"
+        }
+      ],
+      "contactSheetUrl": "/renders/camel-poem-film-v3/frames/contact-sheet.jpg",
+      "frameUrls": [
+        {
+          "label": "01 · Portal (وَمَطْلُوبَةٍ)",
+          "timeSec": 1.55,
+          "url": "/renders/camel-poem-film-v3/frames/kf-01.jpg"
+        },
+        {
+          "label": "02 · Pillars (عِنْدَ ضِيقِ الفَتَى)",
+          "timeSec": 4.15,
+          "url": "/renders/camel-poem-film-v3/frames/kf-02.jpg"
+        },
+        {
+          "label": "03 · The Call (يُنَادِي بِهَا)",
+          "timeSec": 6.35,
+          "url": "/renders/camel-poem-film-v3/frames/kf-03.jpg"
+        },
+        {
+          "label": "04 · Labyrinth (مَنْ أَضَاعَ السَّبِيلْ)",
+          "timeSec": 9.25,
+          "url": "/renders/camel-poem-film-v3/frames/kf-04.jpg"
+        },
+        {
+          "label": "05 · Tunnel (وَفِي جَوْفِهَا)",
+          "timeSec": 11.15,
+          "url": "/renders/camel-poem-film-v3/frames/kf-05.jpg"
+        },
+        {
+          "label": "06 · Serenity (قَدْ ثَوَى هَادِئاً)",
+          "timeSec": 13.45,
+          "url": "/renders/camel-poem-film-v3/frames/kf-06.jpg"
+        },
+        {
+          "label": "07 · Boulder (أَبُو الحَظِّ)",
+          "timeSec": 15.65,
+          "url": "/renders/camel-poem-film-v3/frames/kf-07.jpg"
+        },
+        {
+          "label": "08 · Stairs Climb",
+          "timeSec": 16.95,
+          "url": "/renders/camel-poem-film-v3/frames/kf-08.jpg"
+        },
+        {
+          "label": "09 · Forge Impact Sparks",
+          "timeSec": 17.88,
+          "url": "/renders/camel-poem-film-v3/frames/kf-09.jpg"
+        },
+        {
+          "label": "10 · Hourglass (يَنْتَظِرُ المُسْتَحِيلْ)",
+          "timeSec": 19.05,
+          "url": "/renders/camel-poem-film-v3/frames/kf-10.jpg"
+        },
+        {
+          "label": "11 · Summit Flag & Confetti",
+          "timeSec": 20.65,
+          "url": "/renders/camel-poem-film-v3/frames/kf-11.jpg"
+        },
+        {
+          "label": "12 · Full Poem Lockup",
+          "timeSec": 23.2,
+          "url": "/renders/camel-poem-film-v3/frames/kf-12.jpg"
+        }
+      ]
+    },
+    "engine": "hyperframes_webgl"
+  },
+  {
     "id": "hf-cinema-1798569014919-6370",
     "projectId": "dar-dijlah-coffee",
     "projectTitle": "دار دجلة · 3D Motion Graphics Demo",

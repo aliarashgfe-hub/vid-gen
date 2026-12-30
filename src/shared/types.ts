@@ -267,7 +267,7 @@ export interface RenderJob {
   error?: string;
   logs: string[];
   qa?: QAReport;
-  engine: 'ffmpeg_harfbuzz_libass' | 'hyperframes_webgl';
+  engine: 'ffmpeg_harfbuzz_libass' | 'hyperframes_webgl' | 'remotion';
 }
 
 export interface SkillEntry {
