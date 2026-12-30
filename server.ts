@@ -191,6 +191,49 @@ async function createApp() {
   app.use('/audio', express.static(path.join(PUBLIC_DIR, 'audio')));
   app.use('/compositions', express.static(path.join(PUBLIC_DIR, 'compositions')));
 
+  // Direct streaming + attachment download endpoints for the Rabiiyat Vox MP4 (Cloud Run & iframe safe)
+  const activeVideoPath = path.join(PUBLIC_DIR, 'renders', 'rabiiyat-vox-v1', 'output.mp4');
+  app.get('/api/video/stream', (req: Request, res: Response) => {
+    if (!fs.existsSync(activeVideoPath)) {
+      res.status(404).json({ error: 'Video file not found' });
+      return;
+    }
+    const stat = fs.statSync(activeVideoPath);
+    const total = stat.size;
+    const range = req.headers.range;
+    res.setHeader('Content-Type', 'video/mp4');
+    res.setHeader('Accept-Ranges', 'bytes');
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.setHeader('Access-Control-Allow-Origin', '*');
+
+    if (range) {
+      const match = /bytes=(\d+)-(\d*)/.exec(range);
+      if (match) {
+        const start = Number(match[1]);
+        const end = match[2] ? Math.min(Number(match[2]), total - 1) : Math.min(start + 1024 * 1024 - 1, total - 1);
+        if (start >= total) {
+          res.status(416).setHeader('Content-Range', `bytes */${total}`).end();
+          return;
+        }
+        res.status(206);
+        res.setHeader('Content-Range', `bytes ${start}-${end}/${total}`);
+        res.setHeader('Content-Length', String(end - start + 1));
+        fs.createReadStream(activeVideoPath, { start, end }).pipe(res);
+        return;
+      }
+    }
+    res.setHeader('Content-Length', String(total));
+    fs.createReadStream(activeVideoPath).pipe(res);
+  });
+
+  app.get('/api/video/download', (_req: Request, res: Response) => {
+    if (!fs.existsSync(activeVideoPath)) {
+      res.status(404).json({ error: 'Video file not found' });
+      return;
+    }
+    res.download(activeVideoPath, 'rabiiyat-vox.mp4');
+  });
+
   // System health & real capability matrix
   app.get('/api/health', async (_req: Request, res: Response) => {
     try {

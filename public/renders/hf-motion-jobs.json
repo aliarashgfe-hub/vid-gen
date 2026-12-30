@@ -43,8 +43,8 @@
         "audioCodec": "aac",
         "audioSampleRate": 48000,
         "audioChannels": 2,
-        "fileSizeBytes": 38316669,
-        "bitrateKbps": 7663
+        "fileSizeBytes": 10865703,
+        "bitrateKbps": 2173
       },
       "checks": [
         {

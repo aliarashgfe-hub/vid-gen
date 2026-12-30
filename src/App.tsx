@@ -1,7 +1,9 @@
 import { useRef, useState } from 'react';
-import { Download, Pause, Play } from 'lucide-react';
+import { Download, Loader2, Pause, Play } from 'lucide-react';
 
-const VIDEO_SRC = '/renders/rabiiyat-vox-v1/output.mp4';
+const VIDEO_URL = '/api/video/stream';
+const FALLBACK_VIDEO_URL = '/renders/rabiiyat-vox-v1/output.mp4';
+const DOWNLOAD_URL = '/api/video/download';
 const POSTER_SRC = '/renders/rabiiyat-vox-v1/frames/kf-01.jpg';
 
 const SHOTS = [
@@ -30,15 +32,40 @@ export default function App() {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [activeShotId, setActiveShotId] = useState<string>('1a');
-  const [loadError, setLoadError] = useState(false);
+  const [isDownloading, setIsDownloading] = useState(false);
+  const [videoErr, setVideoErr] = useState<string | null>(null);
 
   const togglePlay = () => {
     const v = videoRef.current;
     if (!v) return;
     if (v.paused) {
-      void v.play().catch(() => undefined);
+      setVideoErr(null);
+      void v.play().catch((err) => {
+        setVideoErr(err instanceof Error ? err.message : 'تعذّر التشغيل');
+      });
     } else {
       v.pause();
+    }
+  };
+
+  const handleDownload = async () => {
+    setIsDownloading(true);
+    try {
+      const res = await fetch(DOWNLOAD_URL);
+      if (!res.ok) throw new Error('Download failed');
+      const blob = await res.blob();
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'rabiiyat-vox.mp4';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 3000);
+    } catch {
+      window.location.href = DOWNLOAD_URL;
+    } finally {
+      setIsDownloading(false);
     }
   };
 
@@ -47,6 +74,7 @@ export default function App() {
     setActiveShotId(shot.id);
     if (!v) return;
     v.currentTime = shot.timeSec;
+    setVideoErr(null);
     void v.play().catch(() => undefined);
     v.scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
@@ -67,7 +95,6 @@ export default function App() {
       dir="rtl"
       className="min-h-screen bg-[#111214] text-[#F1E7D2] selection:bg-[#D4B062]/30 selection:text-[#FAF3E3]"
     >
-      {/* Minimal Header */}
       <header className="border-b border-[#F1E7D2]/10 bg-[#111214]/95">
         <div className="max-w-5xl mx-auto px-5 h-14 flex items-center justify-between">
           <div className="flex items-center gap-3">
@@ -77,63 +104,52 @@ export default function App() {
             </span>
           </div>
           <span className="text-xs font-mono-tabular text-[#D4B062]" dir="ltr">
-            9:16 · 0:40
+            9:16 · 0:40 · 10.8 MB
           </span>
         </div>
       </header>
 
-      {/* Main Screening Stage */}
       <main className="max-w-5xl mx-auto px-5 py-8 md:py-12 space-y-12">
         <section className="grid grid-cols-1 md:grid-cols-[minmax(0,390px)_1fr] gap-8 md:gap-12 items-center">
-          {/* Vertical 9:16 Video Player */}
+          {/* Vertical 9:16 Video Player (native controls always unobstructed) */}
           <div className="mx-auto w-full max-w-[390px]">
             <div className="relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-[#17181B] border border-[#D4B062]/30 shadow-[0_24px_60px_rgba(0,0,0,0.65)]">
               <video
                 ref={videoRef}
-                src={VIDEO_SRC}
                 poster={POSTER_SRC}
                 controls
                 playsInline
-                preload="auto"
+                preload="metadata"
                 onPlay={() => setIsPlaying(true)}
                 onPause={() => setIsPlaying(false)}
                 onEnded={() => setIsPlaying(false)}
                 onTimeUpdate={handleTimeUpdate}
-                onError={() => setLoadError(true)}
+                onError={() => setVideoErr('تعذّر تحميل الفيديو في المشغّل')}
                 className="w-full h-full object-contain bg-[#17181B]"
               >
-                <source src={VIDEO_SRC} type="video/mp4" />
+                <source src={VIDEO_URL} type="video/mp4" />
+                <source src={FALLBACK_VIDEO_URL} type="video/mp4" />
               </video>
 
-              {!isPlaying && !loadError && (
+              {!isPlaying && !videoErr && (
                 <button
                   type="button"
                   onClick={togglePlay}
                   aria-label="تشغيل الفيديو"
-                  className="absolute inset-0 flex items-center justify-center bg-black/20 hover:bg-black/30 transition-colors cursor-pointer"
+                  className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 rounded-full bg-[#9E2B25] text-[#FAF3E3] border-2 border-[#FAF3E3] flex items-center justify-center shadow-[0_12px_30px_rgba(0,0,0,0.6)] hover:bg-[#b5342d] transition-colors cursor-pointer"
                 >
-                  <span className="w-16 h-16 rounded-full bg-[#9E2B25] text-[#FAF3E3] border-2 border-[#FAF3E3] flex items-center justify-center shadow-[0_12px_30px_rgba(0,0,0,0.55)]">
-                    <Play className="w-7 h-7 fill-current mr-0.5" />
-                  </span>
+                  <Play className="w-7 h-7 fill-current mr-0.5" />
                 </button>
               )}
-
-              {loadError && (
-                <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 p-6 text-center bg-[#17181B] text-[#F1E7D2]">
-                  <p className="text-sm">تعذّر تشغيل الفيديو داخل المتصفح.</p>
-                  <a
-                    href={VIDEO_SRC}
-                    download="rabiiyat-vox.mp4"
-                    className="px-4 py-2 rounded-lg bg-[#D4B062] text-[#17181B] text-sm font-bold"
-                  >
-                    تحميل الملف مباشرة
-                  </a>
-                </div>
-              )}
             </div>
+
+            {videoErr && (
+              <p className="mt-3 text-center text-xs text-[#D4B062]">
+                {videoErr} — اضغط زر «تحميل MP4» بالأسفل لتشغيله على جهازك.
+              </p>
+            )}
           </div>
 
-          {/* Clean Editorial Info & Controls */}
           <div className="space-y-7 text-center md:text-right">
             <div className="space-y-3">
               <div className="inline-block px-3 py-1 bg-[#9E2B25] text-[#FAF3E3] text-xs font-arabic-display font-bold">
@@ -167,19 +183,23 @@ export default function App() {
                 {isPlaying ? 'إيقاف مؤقت' : 'تشغيل الفيديو'}
               </button>
 
-              <a
-                href={VIDEO_SRC}
-                download="rabiiyat-vox.mp4"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-lg border border-[#D4B062]/60 text-[#FAF3E3] hover:bg-[#D4B062]/15 font-arabic-display font-bold text-sm transition-colors"
+              <button
+                type="button"
+                onClick={() => void handleDownload()}
+                disabled={isDownloading}
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-lg border border-[#D4B062]/60 text-[#FAF3E3] hover:bg-[#D4B062]/15 disabled:opacity-60 font-arabic-display font-bold text-sm transition-colors cursor-pointer"
               >
-                <Download className="w-4 h-4 text-[#D4B062]" />
-                تحميل MP4
-              </a>
+                {isDownloading ? (
+                  <Loader2 className="w-4 h-4 animate-spin text-[#D4B062]" />
+                ) : (
+                  <Download className="w-4 h-4 text-[#D4B062]" />
+                )}
+                {isDownloading ? 'جاري التحميل...' : 'تحميل MP4'}
+              </button>
             </div>
           </div>
         </section>
 
-        {/* 12-Shot Interactive Jump Grid */}
         <section className="space-y-4 pt-6 border-t border-[#F1E7D2]/10">
           <div className="flex items-center justify-between">
             <h2 className="font-arabic-display font-bold text-base text-[#FAF3E3]">
