@@ -1,0 +1,110 @@
+{
+  "expected": {
+    "ivory": [
+      245,
+      241,
+      232
+    ],
+    "terracotta": [
+      166,
+      75,
+      58
+    ],
+    "navy": [
+      20,
+      34,
+      53
+    ]
+  },
+  "refPng": {
+    "ivory": [
+      245,
+      241,
+      232
+    ],
+    "terracotta": [
+      166,
+      75,
+      58
+    ],
+    "navy": [
+      20,
+      34,
+      53
+    ]
+  },
+  "pipelines": {
+    "rawRemotionJpeg_yuvj420p": {
+      "ivory": [
+        245,
+        239,
+        232
+      ],
+      "terracotta": [
+        170,
+        72,
+        57
+      ],
+      "deltaIvory": 2,
+      "deltaTerra": 5.1
+    },
+    "blindTvReencode_noMatrix": {
+      "ivory": [
+        245,
+        239,
+        232
+      ],
+      "terracotta": [
+        171,
+        68,
+        53
+      ],
+      "deltaIvory": 2,
+      "deltaTerra": 9.95
+    },
+    "explicitBt709_fromPng": {
+      "ivory": [
+        244,
+        240,
+        230
+      ],
+      "terracotta": [
+        165,
+        75,
+        58
+      ],
+      "deltaIvory": 2.45,
+      "deltaTerra": 1
+    },
+    "explicitBt709_fromRawReel": {
+      "ivory": [
+        241,
+        236,
+        229
+      ],
+      "terracotta": [
+        168,
+        71,
+        57
+      ],
+      "deltaIvory": 7.07,
+      "deltaTerra": 4.58
+    }
+  },
+  "bt709ReelStream": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "30/1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "jobId": "najda-mg",
+  "style": "swiss-editorial-2d-motion-graphics",
+  "aiImagesInVideo": 0,
+  "durationSec": 23.62,
+  "sizeBytes": 2852667,
+  "bitrateKbps": 966,
+  "width": 1080,
+  "height": 1920,
+  "videoCodec": "h264",
+  "audioCodec": "aac",
+  "audioSampleRate": 48000,
+  "audioChannels": 2,
+  "coverPath": "/renders/najda-mg/cover.jpg",
+  "answerPath": "/renders/najda-mg/answer.jpg",
+  "videoPath": "/renders/najda-mg/output.mp4",
+  "contactSheetPath": "/renders/najda-mg/frames/contact-sheet.jpg"
+}

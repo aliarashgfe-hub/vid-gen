@@ -191,8 +191,9 @@ async function createApp() {
   app.use('/audio', express.static(path.join(PUBLIC_DIR, 'audio')));
   app.use('/compositions', express.static(path.join(PUBLIC_DIR, 'compositions')));
 
-  // Direct streaming + attachment download endpoints for the Rabiiyat Vox MP4 (Cloud Run & iframe safe)
-  const activeVideoPath = path.join(PUBLIC_DIR, 'renders', 'rabiiyat-vox-v1', 'output.mp4');
+  // Direct streaming + attachment download endpoints for the «من بيتين» high-motion editorial collage MP4, Cover & Answer card
+  const najdaDir = path.join(PUBLIC_DIR, 'renders', 'minbaytayn-collage');
+  const activeVideoPath = path.join(najdaDir, 'output.mp4');
   app.get('/api/video/stream', (req: Request, res: Response) => {
     if (!fs.existsSync(activeVideoPath)) {
       res.status(404).json({ error: 'Video file not found' });
@@ -231,7 +232,34 @@ async function createApp() {
       res.status(404).json({ error: 'Video file not found' });
       return;
     }
-    res.download(activeVideoPath, 'rabiiyat-vox.mp4');
+    res.download(activeVideoPath, 'minbaytayn-collage.mp4');
+  });
+
+  app.get('/api/najda/cover/download', (_req: Request, res: Response) => {
+    const file = path.join(najdaDir, 'cover.jpg');
+    if (!fs.existsSync(file)) {
+      res.status(404).json({ error: 'Cover file not found' });
+      return;
+    }
+    res.download(file, 'minbaytayn-cover.jpg');
+  });
+
+  app.get('/api/najda/answer/download', (_req: Request, res: Response) => {
+    const file = path.join(najdaDir, 'answer.jpg');
+    if (!fs.existsSync(file)) {
+      res.status(404).json({ error: 'Answer image not found' });
+      return;
+    }
+    res.download(file, 'minbaytayn-answer.jpg');
+  });
+
+  app.get('/api/najda/meta', (_req: Request, res: Response) => {
+    const file = path.join(najdaDir, 'meta.json');
+    if (!fs.existsSync(file)) {
+      res.status(404).json({ error: 'Render metadata not found' });
+      return;
+    }
+    res.json(JSON.parse(fs.readFileSync(file, 'utf8')));
   });
 
   // System health & real capability matrix
